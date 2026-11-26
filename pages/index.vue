@@ -89,8 +89,8 @@
               Markdown · Git · MCP adapter · Claude Code / Codex / Cursor / Gemini CLI
             </div>
             <div class="flagship-links">
-              <a href="https://github.com/sudiptadeb/memd" target="_blank" rel="noopener" class="flagship-btn">
-                <span class="flagship-btn-label">Code</span>github.com/sudiptadeb/memd
+              <a href="https://github.com/debkosh/memd" target="_blank" rel="noopener" class="flagship-btn">
+                <span class="flagship-btn-label">Code</span>github.com/debkosh/memd
                 <Icon name="arrow-up-right" :size="13" stroke="var(--fg-3)" />
               </a>
               <a href="https://memd.debkosh.com" target="_blank" rel="noopener" class="flagship-btn">
@@ -132,11 +132,11 @@
                 <span class="flagship-btn-label">Tour</span>debkosh.com/project-b
                 <Icon name="arrow-right" :size="13" stroke="var(--fg-3)" />
               </NuxtLink>
-              <a href="https://github.com/sudiptadeb/project-b" target="_blank" rel="noopener" class="flagship-btn">
-                <span class="flagship-btn-label">Code</span>sudiptadeb/project-b
+              <a href="https://github.com/debkosh/project-b" target="_blank" rel="noopener" class="flagship-btn">
+                <span class="flagship-btn-label">Code</span>debkosh/project-b
                 <Icon name="arrow-up-right" :size="13" stroke="var(--fg-3)" />
               </a>
-              <a href="https://github.com/sudiptadeb/project-b/releases" target="_blank" rel="noopener" class="flagship-btn">
+              <a href="https://github.com/debkosh/project-b/releases" target="_blank" rel="noopener" class="flagship-btn">
                 <span class="flagship-btn-label">Get it</span>Releases
                 <Icon name="arrow-up-right" :size="13" stroke="var(--fg-3)" />
               </a>
@@ -163,7 +163,7 @@
             </div>
             <div class="card-body">
               <div class="card-head">
-                <h3 class="card-name"><a href="https://github.com/sudiptadeb/linfer" target="_blank" rel="noopener" class="card-link">linfer</a></h3>
+                <h3 class="card-name"><a href="https://github.com/debkosh/linfer" target="_blank" rel="noopener" class="card-link">linfer</a></h3>
                 <span class="card-cat">Local LLMs</span>
               </div>
               <p class="card-tagline">
@@ -177,7 +177,7 @@
               </p>
               <div class="card-stack">Go · llama.cpp · oMLX · OpenAI-compatible</div>
               <div class="card-links">
-                <a href="https://github.com/sudiptadeb/linfer" target="_blank" rel="noopener" class="card-chip"><span class="card-chip-label">Repo</span>sudiptadeb/linfer <Icon name="arrow-up-right" :size="12" /></a>
+                <a href="https://github.com/debkosh/linfer" target="_blank" rel="noopener" class="card-chip"><span class="card-chip-label">Repo</span>debkosh/linfer <Icon name="arrow-up-right" :size="12" /></a>
               </div>
             </div>
           </div>
@@ -192,7 +192,7 @@
             </div>
             <div class="card-body">
               <div class="card-head">
-                <h3 class="card-name"><a href="https://github.com/sudiptadeb/linfer-bench" target="_blank" rel="noopener" class="card-link">linfer-bench</a></h3>
+                <h3 class="card-name"><a href="https://github.com/debkosh/linfer-bench" target="_blank" rel="noopener" class="card-link">linfer-bench</a></h3>
                 <span class="card-cat">Benchmark</span>
               </div>
               <p class="card-tagline">
@@ -205,7 +205,7 @@
               </p>
               <div class="card-stack">Go · OpenAI-compatible · HTML report</div>
               <div class="card-links">
-                <a href="https://github.com/sudiptadeb/linfer-bench" target="_blank" rel="noopener" class="card-chip"><span class="card-chip-label">Repo</span>sudiptadeb/linfer-bench <Icon name="arrow-up-right" :size="12" /></a>
+                <a href="https://github.com/debkosh/linfer-bench" target="_blank" rel="noopener" class="card-chip"><span class="card-chip-label">Repo</span>debkosh/linfer-bench <Icon name="arrow-up-right" :size="12" /></a>
               </div>
             </div>
           </div>
@@ -223,7 +223,7 @@
             </div>
             <div class="card-body">
               <div class="card-head">
-                <h3 class="card-name"><a href="https://github.com/sudiptadeb/termulaa" target="_blank" rel="noopener" class="card-link">termulaa</a></h3>
+                <h3 class="card-name"><a href="https://github.com/debkosh/termulaa" target="_blank" rel="noopener" class="card-link">termulaa</a></h3>
                 <span class="card-cat">Terminal</span>
               </div>
               <p class="card-tagline">
@@ -238,7 +238,7 @@
               </p>
               <div class="card-stack">Go · xterm.js · WebSocket · Android</div>
               <div class="card-links">
-                <a href="https://github.com/sudiptadeb/termulaa" target="_blank" rel="noopener" class="card-chip"><span class="card-chip-label">Repo</span>sudiptadeb/termulaa <Icon name="arrow-up-right" :size="12" /></a>
+                <a href="https://github.com/debkosh/termulaa" target="_blank" rel="noopener" class="card-chip"><span class="card-chip-label">Repo</span>debkosh/termulaa <Icon name="arrow-up-right" :size="12" /></a>
               </div>
             </div>
           </div>
@@ -253,7 +253,7 @@
             </div>
             <div class="card-body">
               <div class="card-head">
-                <h3 class="card-name"><a href="https://github.com/sudiptadeb/amarit" target="_blank" rel="noopener" class="card-link">amarit</a></h3>
+                <h3 class="card-name"><a href="https://github.com/debkosh/amarit" target="_blank" rel="noopener" class="card-link">amarit</a></h3>
                 <span class="card-cat">Ops · Go library</span>
               </div>
               <p class="card-tagline">Keep it alive. Keep it current.</p>
@@ -263,9 +263,9 @@
                 checksum-verified, rolling back if the new version doesn't come up. No config, no
                 root, no ports.
               </p>
-              <div class="card-stack card-install">curl -fsSL https://raw.githubusercontent.com/sudiptadeb/amarit/main/install.sh | sh</div>
+              <div class="card-stack card-install">curl -fsSL https://raw.githubusercontent.com/debkosh/amarit/main/install.sh | sh</div>
               <div class="card-links">
-                <a href="https://github.com/sudiptadeb/amarit" target="_blank" rel="noopener" class="card-chip"><span class="card-chip-label">Repo</span>sudiptadeb/amarit <Icon name="arrow-up-right" :size="12" /></a>
+                <a href="https://github.com/debkosh/amarit" target="_blank" rel="noopener" class="card-chip"><span class="card-chip-label">Repo</span>debkosh/amarit <Icon name="arrow-up-right" :size="12" /></a>
               </div>
             </div>
           </div>
@@ -276,7 +276,7 @@
           <div class="card">
             <div class="card-body card-body-flat">
               <div class="card-head">
-                <h3 class="card-name"><a href="https://github.com/sudiptadeb/synckosh" target="_blank" rel="noopener" class="card-link">synckosh</a></h3>
+                <h3 class="card-name"><a href="https://github.com/debkosh/synckosh" target="_blank" rel="noopener" class="card-link">synckosh</a></h3>
                 <span class="card-cat">Sync · Go library</span>
               </div>
               <p class="card-tagline">Sync for apps that keep the user's data on their devices.</p>
@@ -288,7 +288,7 @@
               </p>
               <div class="card-stack">Go · bbolt · end-to-end encrypted</div>
               <div class="card-links">
-                <a href="https://github.com/sudiptadeb/synckosh" target="_blank" rel="noopener" class="card-chip"><span class="card-chip-label">Repo</span>sudiptadeb/synckosh <Icon name="arrow-up-right" :size="12" /></a>
+                <a href="https://github.com/debkosh/synckosh" target="_blank" rel="noopener" class="card-chip"><span class="card-chip-label">Repo</span>debkosh/synckosh <Icon name="arrow-up-right" :size="12" /></a>
               </div>
             </div>
           </div>
@@ -296,7 +296,7 @@
           <div class="card">
             <div class="card-body card-body-flat">
               <div class="card-head">
-                <h3 class="card-name"><a href="https://github.com/sudiptadeb/keykosh" target="_blank" rel="noopener" class="card-link">keykosh</a></h3>
+                <h3 class="card-name"><a href="https://github.com/debkosh/keykosh" target="_blank" rel="noopener" class="card-link">keykosh</a></h3>
                 <span class="card-cat">Secrets · CLI</span>
               </div>
               <p class="card-tagline">Your keys in one folder, sealed with one passphrase.</p>
@@ -308,7 +308,7 @@
               </p>
               <div class="card-stack">Go · age · git</div>
               <div class="card-links">
-                <a href="https://github.com/sudiptadeb/keykosh" target="_blank" rel="noopener" class="card-chip"><span class="card-chip-label">Repo</span>sudiptadeb/keykosh <Icon name="arrow-up-right" :size="12" /></a>
+                <a href="https://github.com/debkosh/keykosh" target="_blank" rel="noopener" class="card-chip"><span class="card-chip-label">Repo</span>debkosh/keykosh <Icon name="arrow-up-right" :size="12" /></a>
               </div>
             </div>
           </div>
@@ -326,7 +326,7 @@
             </div>
             <div class="card-body">
               <div class="card-head">
-                <h3 class="card-name"><a href="https://github.com/sudiptadeb/keysat" target="_blank" rel="noopener" class="card-link">keysat</a></h3>
+                <h3 class="card-name"><a href="https://github.com/debkosh/keysat" target="_blank" rel="noopener" class="card-link">keysat</a></h3>
                 <span class="card-cat">macOS · same system</span>
               </div>
               <p class="card-tagline">A local-first keystroke and activity tracker for macOS.</p>
@@ -337,7 +337,7 @@
               </p>
               <div class="card-stack">Go · SQLite + FTS5 · Alpine.js</div>
               <div class="card-links">
-                <a href="https://github.com/sudiptadeb/keysat" target="_blank" rel="noopener" class="card-chip"><span class="card-chip-label">Repo</span>sudiptadeb/keysat <Icon name="arrow-up-right" :size="12" /></a>
+                <a href="https://github.com/debkosh/keysat" target="_blank" rel="noopener" class="card-chip"><span class="card-chip-label">Repo</span>debkosh/keysat <Icon name="arrow-up-right" :size="12" /></a>
               </div>
             </div>
           </div>
@@ -352,7 +352,7 @@
             </div>
             <div class="card-body">
               <div class="card-head">
-                <h3 class="card-name"><a href="https://github.com/sudiptadeb/etchosts" target="_blank" rel="noopener" class="card-link">etchosts</a></h3>
+                <h3 class="card-name"><a href="https://github.com/debkosh/etchosts" target="_blank" rel="noopener" class="card-link">etchosts</a></h3>
                 <span class="card-cat">Android</span>
               </div>
               <p class="card-tagline">An /etc/hosts file for your phone, without root.</p>
@@ -363,7 +363,7 @@
               </p>
               <div class="card-stack">Kotlin · VpnService · DoH</div>
               <div class="card-links">
-                <a href="https://github.com/sudiptadeb/etchosts" target="_blank" rel="noopener" class="card-chip"><span class="card-chip-label">Repo</span>sudiptadeb/etchosts <Icon name="arrow-up-right" :size="12" /></a>
+                <a href="https://github.com/debkosh/etchosts" target="_blank" rel="noopener" class="card-chip"><span class="card-chip-label">Repo</span>debkosh/etchosts <Icon name="arrow-up-right" :size="12" /></a>
               </div>
             </div>
           </div>
@@ -386,7 +386,7 @@
               <div class="card-stack">Go · TypeScript · OKLCH · APCA</div>
               <div class="card-links">
                 <NuxtLink to="/gulal" class="card-chip"><span class="card-chip-label">Site</span>debkosh.com/gulal <Icon name="arrow-right" :size="12" /></NuxtLink>
-                <a href="https://github.com/sudiptadeb/gulal" target="_blank" rel="noopener" class="card-chip"><span class="card-chip-label">Repo</span>sudiptadeb/gulal <Icon name="arrow-up-right" :size="12" /></a>
+                <a href="https://github.com/debkosh/gulal" target="_blank" rel="noopener" class="card-chip"><span class="card-chip-label">Repo</span>debkosh/gulal <Icon name="arrow-up-right" :size="12" /></a>
               </div>
             </div>
           </div>
@@ -397,7 +397,7 @@
           <div class="card">
             <div class="card-body card-body-flat">
               <div class="card-head">
-                <h3 class="card-name"><a href="https://github.com/sudiptadeb/deskrig" target="_blank" rel="noopener" class="card-link">deskrig</a></h3>
+                <h3 class="card-name"><a href="https://github.com/debkosh/deskrig" target="_blank" rel="noopener" class="card-link">deskrig</a></h3>
                 <span class="card-cat">Testing · agents</span>
               </div>
               <p class="card-tagline">Let an agent test an app the way a person would.</p>
@@ -408,7 +408,7 @@
               </p>
               <div class="card-stack">Go · macOS · Tart</div>
               <div class="card-links">
-                <a href="https://github.com/sudiptadeb/deskrig" target="_blank" rel="noopener" class="card-chip"><span class="card-chip-label">Repo</span>sudiptadeb/deskrig <Icon name="arrow-up-right" :size="12" /></a>
+                <a href="https://github.com/debkosh/deskrig" target="_blank" rel="noopener" class="card-chip"><span class="card-chip-label">Repo</span>debkosh/deskrig <Icon name="arrow-up-right" :size="12" /></a>
               </div>
             </div>
           </div>
@@ -416,7 +416,7 @@
           <div class="card">
             <div class="card-body card-body-flat">
               <div class="card-head">
-                <h3 class="card-name"><a href="https://github.com/sudiptadeb/sackup" target="_blank" rel="noopener" class="card-link">sackup</a></h3>
+                <h3 class="card-name"><a href="https://github.com/debkosh/sackup" target="_blank" rel="noopener" class="card-link">sackup</a></h3>
                 <span class="card-cat">Android</span>
               </div>
               <p class="card-tagline">
@@ -429,7 +429,7 @@
               </p>
               <div class="card-stack">Kotlin · Jetpack Compose · USB-OTG</div>
               <div class="card-links">
-                <a href="https://github.com/sudiptadeb/sackup" target="_blank" rel="noopener" class="card-chip"><span class="card-chip-label">Repo</span>sudiptadeb/sackup <Icon name="arrow-up-right" :size="12" /></a>
+                <a href="https://github.com/debkosh/sackup" target="_blank" rel="noopener" class="card-chip"><span class="card-chip-label">Repo</span>debkosh/sackup <Icon name="arrow-up-right" :size="12" /></a>
               </div>
             </div>
           </div>
@@ -450,7 +450,7 @@
               <NuxtLink to="/labs" class="more-link">
                 Full index <Icon name="arrow-right" :size="13" />
               </NuxtLink>
-              <a href="https://github.com/sudiptadeb" target="_blank" rel="noopener" class="more-link">
+              <a href="https://github.com/debkosh" target="_blank" rel="noopener" class="more-link">
                 All repos <Icon name="arrow-up-right" :size="13" />
               </a>
             </div>

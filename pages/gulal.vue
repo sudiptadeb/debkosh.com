@@ -77,7 +77,7 @@
       <div class="inner">
         <div class="kicker">Install</div>
         <pre class="code">npm install @debkosh/gulal
-go get github.com/sudiptadeb/gulal</pre>
+go get github.com/debkosh/gulal</pre>
       </div>
     </section>
 
@@ -90,7 +90,7 @@ go get github.com/sudiptadeb/gulal</pre>
 </template>
 
 <script setup lang="ts">
-const REPO = 'https://github.com/sudiptadeb/gulal'
+const REPO = 'https://github.com/debkosh/gulal'
 const mountEl = ref<HTMLElement | null>(null)
 
 onMounted(async () => {

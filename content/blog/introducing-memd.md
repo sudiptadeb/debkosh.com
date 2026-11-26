@@ -8,7 +8,7 @@ summary: Every AI coding tool ships its own memory, and none of them talk. memd 
 short: Agent memory today belongs to the host, you cannot read it as a file, diff it, or take it with you. memd flips that. Memory is a folder of Markdown files you own, the server is a thin MCP adapter over it, and every tool that speaks MCP shares the same memory. Teach it once, every agent knows it.
 ---
 
-Teach it once, every agent knows it. That is the entire pitch for memd, a tool I have been building on nights and weekends, and after a few months of it quietly running my own work it is public today: MIT licensed at [github.com/sudiptadeb/memd](https://github.com/sudiptadeb/memd), hosted at [memd.debkosh.com](https://memd.debkosh.com).
+Teach it once, every agent knows it. That is the entire pitch for memd, a tool I have been building on nights and weekends, and after a few months of it quietly running my own work it is public today: MIT licensed at [github.com/debkosh/memd](https://github.com/debkosh/memd), hosted at [memd.debkosh.com](https://memd.debkosh.com).
 
 ## Every tool remembers, none of them share
 
@@ -54,4 +54,4 @@ That is also why I trust the file-first premise more than when I started. I have
 
 ## Try it, then tell me what's wrong with it
 
-memd is MIT licensed at [github.com/sudiptadeb/memd](https://github.com/sudiptadeb/memd), and the docs live at [memd.debkosh.com](https://memd.debkosh.com). It is a personal project serving one very opinionated user so far, which means the sharp edges are exactly the ones my own workflow never hits. If you run it and the model breaks down, the folder layout fights your agent, the Git debounce loses an edit, dream fades something it shouldn't have, I want to hear it, and the critical version is worth more to me than the kind one. Issues on the repo, or email, either works.
+memd is MIT licensed at [github.com/debkosh/memd](https://github.com/debkosh/memd), and the docs live at [memd.debkosh.com](https://memd.debkosh.com). It is a personal project serving one very opinionated user so far, which means the sharp edges are exactly the ones my own workflow never hits. If you run it and the model breaks down, the folder layout fights your agent, the Git debounce loses an edit, dream fades something it shouldn't have, I want to hear it, and the critical version is worth more to me than the kind one. Issues on the repo, or email, either works.

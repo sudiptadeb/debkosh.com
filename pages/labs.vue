@@ -60,7 +60,7 @@
             <Icon :name="tool.home.startsWith('/') ? 'arrow-right' : 'arrow-up-right'" :size="12" />
           </a>
           <a :href="repoUrl(tool)" target="_blank" rel="noopener">
-            sudiptadeb/{{ tool.name }} <Icon name="arrow-up-right" :size="12" />
+            debkosh/{{ tool.name }} <Icon name="arrow-up-right" :size="12" />
           </a>
         </div>
       </div>
@@ -81,7 +81,7 @@
 
 <script setup lang="ts">
 type Tool = { name: string; desc: string; stack: string; year: string; flagship?: boolean; home?: string }
-const repoUrl = (t: Tool) => `https://github.com/sudiptadeb/${t.name}`
+const repoUrl = (t: Tool) => `https://github.com/debkosh/${t.name}`
 
 const tools: Tool[] = [
   {

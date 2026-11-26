@@ -214,7 +214,7 @@
             <li>Chrome extensions are built in, but off behind a flag in Settings, Flags.</li>
             <li>
               Sync is planned, not shipped. It will use
-              <a href="https://github.com/sudiptadeb/synckosh" target="_blank" rel="noopener">synckosh</a>,
+              <a href="https://github.com/debkosh/synckosh" target="_blank" rel="noopener">synckosh</a>,
               an end-to-end encrypted sync library, which is public.
             </li>
             <li>The Mac app isn't notarized, so macOS asks once before the first launch.</li>
@@ -262,7 +262,7 @@
               Latest release <Icon name="arrow-up-right" :size="14" />
             </a>
             <a :href="REPO" target="_blank" rel="noopener" class="btn">
-              <Icon name="github" :size="15" /> sudiptadeb/project-b
+              <Icon name="github" :size="15" /> debkosh/project-b
             </a>
           </div>
         </div>
@@ -278,8 +278,8 @@
 </template>
 
 <script setup lang="ts">
-const REPO = 'https://github.com/sudiptadeb/project-b'
-const RELEASES = 'https://github.com/sudiptadeb/project-b/releases/latest'
+const REPO = 'https://github.com/debkosh/project-b'
+const RELEASES = 'https://github.com/debkosh/project-b/releases/latest'
 
 const features = [
   {
@@ -344,10 +344,10 @@ useHead({
         applicationCategory: 'BrowserApplication',
         operatingSystem: 'macOS, Android',
         softwareVersion: '0.2.83',
-        license: 'https://github.com/sudiptadeb/project-b/blob/main/LICENSE',
-        codeRepository: 'https://github.com/sudiptadeb/project-b',
+        license: 'https://github.com/debkosh/project-b/blob/main/LICENSE',
+        codeRepository: 'https://github.com/debkosh/project-b',
         url: 'https://debkosh.com/project-b',
-        downloadUrl: 'https://github.com/sudiptadeb/project-b/releases/latest',
+        downloadUrl: 'https://github.com/debkosh/project-b/releases/latest',
         author: { '@type': 'Person', name: 'Sudipta Deb', url: 'https://debkosh.com' },
         offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
       }),
