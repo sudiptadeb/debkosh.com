@@ -112,7 +112,7 @@
         <div class="flagship flagship-second">
           <div>
             <div class="flagship-pill">Experiment · MIT · v0.2.83</div>
-            <h3 class="flagship-name"><NuxtLink to="/project-b" class="card-link">Project B</NuxtLink></h3>
+            <h3 class="flagship-name"><ProjectIcon name="project-b" :size="30" /><NuxtLink to="/project-b" class="card-link">Project B</NuxtLink></h3>
             <p class="flagship-tagline">
               An experiment in better browser architecture. A browser you can DIY.
             </p>

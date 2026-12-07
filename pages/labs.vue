@@ -83,7 +83,7 @@
 <script setup lang="ts">
 type Tool = { name: string; desc: string; stack: string; year: string; flagship?: boolean; home?: string }
 // Projects with an icon in public/brand/; the rest keep the status dot.
-const ICONS = ['memd', 'amarit', 'termulaa', 'etchosts', 'synckosh', 'keykosh', 'gulal', 'deskrig']
+const ICONS = ['memd', 'project-b', 'amarit', 'termulaa', 'etchosts', 'synckosh', 'keykosh', 'gulal', 'deskrig']
 const repoUrl = (t: Tool) => `https://github.com/debkosh/${t.name}`
 
 const tools: Tool[] = [
