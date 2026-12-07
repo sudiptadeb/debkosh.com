@@ -46,11 +46,9 @@ export default defineEventHandler(async (event) => {
     '<?xml version="1.0" encoding="UTF-8"?>',
     '<rss version="2.0">',
     '  <channel>',
-    `    <title>${escapeXml('Sudipta Deb · debkosh.com')}</title>`,
+    '    <title>Sudipta Deb · debkosh.com</title>',
     `    <link>${SITE}/blogs</link>`,
-    `    <description>${escapeXml(
-      'Long-form on enterprise browsers, proxies, and enforcement. How it actually works, what the tradeoffs really cost.'
-    )}</description>`,
+    '    <description>Long-form on enterprise browsers, proxies, and enforcement. How it actually works, what the tradeoffs really cost.</description>',
     '    <language>en</language>',
     items,
     '  </channel>',
