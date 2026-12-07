@@ -4,7 +4,6 @@
     :style="{
       width: size + 'px',
       height: size + 'px',
-      borderRadius: radius + 'px',
       fontSize: fontSize + 'px',
     }"
     aria-hidden="true"
@@ -17,10 +16,9 @@
 withDefaults(
   defineProps<{
     size?: number
-    radius?: number
     fontSize?: number
   }>(),
-  { size: 24, radius: 5, fontSize: 13 },
+  { size: 24, fontSize: 13 },
 )
 </script>
 
@@ -29,6 +27,7 @@ withDefaults(
   display: inline-flex;
   align-items: center;
   justify-content: center;
+  border-radius: 5px;
   background: var(--ink);
   color: var(--bg);
   font-family: var(--font-sans);
