@@ -9,7 +9,7 @@
       </template>
       <template #nav>
         <span class="hdr-brand">
-          <DMark :size="22" :font-size="12" />
+          <DMark :size="22" />
           <span class="hdr-name">Sudipta Deb</span>
         </span>
       </template>

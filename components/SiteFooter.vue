@@ -2,7 +2,7 @@
   <footer class="ftr" :style="{ marginTop: marginTop + 'px' }">
     <div class="ftr-inner" :style="{ maxWidth: maxWidth + 'px' }">
       <div class="ftr-brand">
-        <DMark :size="22" :font-size="12" />
+        <DMark :size="22" />
         <span class="ftr-label">Sudipta Deb · {{ label }}</span>
       </div>
       <div class="ftr-links">

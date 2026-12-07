@@ -40,6 +40,7 @@ export default defineNuxtConfig({
       ],
       link: [
         { rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' },
+        { rel: 'apple-touch-icon', href: '/apple-touch-icon.png' },
         // Self-hosted fonts (see assets/css/tokens.css @font-face). Preload the
         // two above-the-fold faces; Space Mono 700 loads on demand.
         {
