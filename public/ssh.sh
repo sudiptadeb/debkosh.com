@@ -8,7 +8,7 @@
 # runs pass the code instead: ... | sh -s -- ABC-DEF-GHJ
 #
 # The pairing code comes from https://memd.debkosh.com/rc and works once,
-# for ten minutes. With a code, the script installs amarit and termulaa and
+# within the hours chosen when it was minted. With a code, the script installs amarit and termulaa and
 # leaves termulaa running under amarit, paired to memd.debkosh.com.
 #
 # Run it as a normal user and everything stays in that account. Run it with
@@ -230,7 +230,7 @@ echo "… Installing termulaa and pairing (installer output below)"
 if [ "$(cat "$TMP/termulaa.rc")" != 0 ]; then
   echo "✗ termulaa setup failed (see above)."
   if grep -q "invalid or expired" "$TMP/termulaa.log"; then
-    echo "  Codes work once, for ten minutes: mint a new one at $RC_SERVER/rc and run this again."
+    echo "  Codes work once and expire: mint a new one at $RC_SERVER/rc and run this again."
   fi
   exit 1
 fi
