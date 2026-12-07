@@ -1,5 +1,5 @@
 <template>
-  <NuxtLink :to="to" class="brand">
+  <NuxtLink to="/" class="brand">
     <DMark />
     <span class="brand-name">Sudipta Deb</span>
     <span v-if="domain" class="brand-domain">{{ domain }}</span>
@@ -9,10 +9,9 @@
 <script setup lang="ts">
 withDefaults(
   defineProps<{
-    to?: string
     domain?: string
   }>(),
-  { to: '/', domain: '' },
+  { domain: '' },
 )
 </script>
 
