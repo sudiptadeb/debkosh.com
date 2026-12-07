@@ -279,7 +279,7 @@
 
 <script setup lang="ts">
 const REPO = 'https://github.com/debkosh/project-b'
-const RELEASES = 'https://github.com/debkosh/project-b/releases/latest'
+const RELEASES = `${REPO}/releases/latest`
 
 const features = [
   {
@@ -344,10 +344,10 @@ useHead({
         applicationCategory: 'BrowserApplication',
         operatingSystem: 'macOS, Android',
         softwareVersion: '0.2.83',
-        license: 'https://github.com/debkosh/project-b/blob/main/LICENSE',
-        codeRepository: 'https://github.com/debkosh/project-b',
+        license: `${REPO}/blob/main/LICENSE`,
+        codeRepository: REPO,
         url: 'https://debkosh.com/project-b',
-        downloadUrl: 'https://github.com/debkosh/project-b/releases/latest',
+        downloadUrl: RELEASES,
         author: { '@type': 'Person', name: 'Sudipta Deb', url: 'https://debkosh.com' },
         offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
       }),
