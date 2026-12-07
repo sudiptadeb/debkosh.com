@@ -63,6 +63,11 @@ def build(proj,text,ink,sky):
   if proj=='keykosh':
     k=L[0]; r=S*1.9; sw=S*0.9; cx=k['b'][0]+S/2; cy=ASC+r-sw*0.6
     ex.append(f'<circle cx="{cx:.0f}" cy="{cy:.0f}" r="{r-sw/2:.0f}" fill="none" stroke="{sky}" stroke-width="{sw:.0f}"/>'); bx.append(cy+r); XL.append(cx-r)
+  if proj=='project-b':  # the b drawn as in the icon: its bowl is a window whose top bar is the shell
+    b=L[-1]; b['skip']=True; x0=b['b'][0]; W=b['b'][2]-b['b'][0]; H=XH+S*0.15
+    ex.append(rect(x0,0,x0+S,ASC,ink))
+    ex.append(f'<path d="M{x0:.0f},0H{x0+W:.0f}V{H:.0f}H{x0:.0f}Z M{x0+S:.0f},{S:.0f}V{H-S:.0f}H{x0+W-S:.0f}V{S:.0f}Z" fill="{ink}" fill-rule="evenodd"/>')
+    ih=H-2*S; ex.append(rect(x0+S,H-S-ih*0.28,x0+W-S,H-S,sky))
   if proj=='debkosh':
     asc=[l for l in L if l['ch'] in 'dbkh']
     ex.append(rect(asc[0]['b'][0],ASC-2,asc[-1]['b'][2],ASC+S*0.8,ink)); bx.append(ASC+S*0.8)

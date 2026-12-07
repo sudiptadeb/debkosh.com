@@ -13,6 +13,10 @@ def band_poly(cx,base,r,ya,yb,n=24):
   return P(L+R)
 def icon(p,fg,sky,bg):
   sw=10
+  if p=='project-b':  # the b's bowl is a browser window: a sash frame whose top bar is the shell
+    return (f'<path d="M31 18V82" stroke="{fg}" stroke-width="10" fill="none"/>'
+      f'<rect x="31" y="41" width="40" height="36" rx="3" fill="none" stroke="{fg}" stroke-width="10"/>'
+      f'<rect x="36" y="46" width="30" height="7" fill="{sky}"/>')
   if p=='debkosh': return glyphicon('debkosh','deb',fg,sky)
   if p=='memd': return glyphicon('memd-m','m',fg,sky)
   if p=='amarit':

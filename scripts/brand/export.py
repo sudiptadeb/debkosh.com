@@ -10,7 +10,7 @@ def oklch(L,C,h):
 import re
 def hexify(s): return re.sub(r"oklch\(([\d.]+) ([\d.]+) ([\d.]+)\)",lambda m: oklch(*map(float,m.groups())),s)
 PROJ={'debkosh':('debkosh','debkosh','debkosh'),'memd':('memd','memd','memd'),'amarit':('amarit','amarit','amarit'),'termulaa':('termulaa','termulaa','termulaa'),
- 'deskrig':('deskrig','deskrig','deskrig'),'keykosh':('keykosh','keykosh','keykosh'),'synckosh':('synckosh','synckosh','synckosh'),'gulal':('gulal','gulal','gulal'),'etchosts':('etchosts','etchosts','etchosts')}
+ 'deskrig':('deskrig','deskrig','deskrig'),'keykosh':('keykosh','keykosh','keykosh'),'synckosh':('synckosh','synckosh','synckosh'),'gulal':('gulal','gulal','gulal'),'etchosts':('etchosts','etchosts','etchosts'),'project-b':('project-b','project-b','project-b')}
 TINK='#0F1419'; WHITE='#FFFFFF'
 def icon_svg(ic,dark=True,size=512):
   bg,fg=(TINK,WHITE) if dark else (WHITE,TINK)

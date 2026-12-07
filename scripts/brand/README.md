@@ -15,6 +15,7 @@ an ink tile or ink on white; sky blue (#0EA5E9) marks the one living part of eac
 | synckosh | two linked rings | the o becomes the two rings |
 | gulal | a heap of colour as the top of the g | the g's bowl holds the heap |
 | etchosts | the slash and the file's lines | etc/hosts with a sky slash |
+| project-b | a b whose bowl is a browser window, its top bar the shell | the same b ends the name |
 
 ## Export
 
