@@ -78,7 +78,7 @@
         <div class="flagship">
           <div>
             <div class="flagship-pill">Flagship</div>
-            <h3 class="flagship-name"><a href="https://memd.debkosh.com" target="_blank" rel="noopener" class="card-link">memd</a></h3>
+            <h3 class="flagship-name"><ProjectIcon name="memd" :size="30" /><a href="https://memd.debkosh.com" target="_blank" rel="noopener" class="card-link">memd</a></h3>
             <p class="flagship-tagline">Teach it once, every agent knows it.</p>
             <p class="flagship-body">
               The memory is a set of Markdown files the agent reads and maintains. You own them,
@@ -223,7 +223,7 @@
             </div>
             <div class="card-body">
               <div class="card-head">
-                <h3 class="card-name"><a href="https://github.com/debkosh/termulaa" target="_blank" rel="noopener" class="card-link">termulaa</a></h3>
+                <h3 class="card-name"><ProjectIcon name="termulaa" /><a href="https://github.com/debkosh/termulaa" target="_blank" rel="noopener" class="card-link">termulaa</a></h3>
                 <span class="card-cat">Terminal</span>
               </div>
               <p class="card-tagline">
@@ -253,7 +253,7 @@
             </div>
             <div class="card-body">
               <div class="card-head">
-                <h3 class="card-name"><a href="https://github.com/debkosh/amarit" target="_blank" rel="noopener" class="card-link">amarit</a></h3>
+                <h3 class="card-name"><ProjectIcon name="amarit" /><a href="https://github.com/debkosh/amarit" target="_blank" rel="noopener" class="card-link">amarit</a></h3>
                 <span class="card-cat">Ops · Go library</span>
               </div>
               <p class="card-tagline">Keep it alive. Keep it current.</p>
@@ -276,7 +276,7 @@
           <div class="card">
             <div class="card-body card-body-flat">
               <div class="card-head">
-                <h3 class="card-name"><a href="https://github.com/debkosh/synckosh" target="_blank" rel="noopener" class="card-link">synckosh</a></h3>
+                <h3 class="card-name"><ProjectIcon name="synckosh" /><a href="https://github.com/debkosh/synckosh" target="_blank" rel="noopener" class="card-link">synckosh</a></h3>
                 <span class="card-cat">Sync · Go library</span>
               </div>
               <p class="card-tagline">Sync for apps that keep the user's data on their devices.</p>
@@ -296,7 +296,7 @@
           <div class="card">
             <div class="card-body card-body-flat">
               <div class="card-head">
-                <h3 class="card-name"><a href="https://github.com/debkosh/keykosh" target="_blank" rel="noopener" class="card-link">keykosh</a></h3>
+                <h3 class="card-name"><ProjectIcon name="keykosh" /><a href="https://github.com/debkosh/keykosh" target="_blank" rel="noopener" class="card-link">keykosh</a></h3>
                 <span class="card-cat">Secrets · CLI</span>
               </div>
               <p class="card-tagline">Your keys in one folder, sealed with one passphrase.</p>
@@ -352,7 +352,7 @@
             </div>
             <div class="card-body">
               <div class="card-head">
-                <h3 class="card-name"><a href="https://github.com/debkosh/etchosts" target="_blank" rel="noopener" class="card-link">etchosts</a></h3>
+                <h3 class="card-name"><ProjectIcon name="etchosts" /><a href="https://github.com/debkosh/etchosts" target="_blank" rel="noopener" class="card-link">etchosts</a></h3>
                 <span class="card-cat">Android</span>
               </div>
               <p class="card-tagline">An /etc/hosts file for your phone, without root.</p>
@@ -374,7 +374,7 @@
           <div class="card">
             <div class="card-body card-body-flat">
               <div class="card-head">
-                <h3 class="card-name"><NuxtLink to="/gulal" class="card-link">gulal</NuxtLink></h3>
+                <h3 class="card-name"><ProjectIcon name="gulal" /><NuxtLink to="/gulal" class="card-link">gulal</NuxtLink></h3>
                 <span class="card-cat">Colour · Go + TS library</span>
               </div>
               <p class="card-tagline">Colours made for where they sit.</p>
@@ -397,7 +397,7 @@
           <div class="card">
             <div class="card-body card-body-flat">
               <div class="card-head">
-                <h3 class="card-name"><a href="https://github.com/debkosh/deskrig" target="_blank" rel="noopener" class="card-link">deskrig</a></h3>
+                <h3 class="card-name"><ProjectIcon name="deskrig" /><a href="https://github.com/debkosh/deskrig" target="_blank" rel="noopener" class="card-link">deskrig</a></h3>
                 <span class="card-cat">Testing · agents</span>
               </div>
               <p class="card-tagline">Let an agent test an app the way a person would.</p>
@@ -902,6 +902,9 @@ useHead({
 }
 
 .flagship-name {
+  display: flex;
+  align-items: center;
+  gap: 12px;
   font: 600 28px/1 var(--font-sans);
   letter-spacing: -0.03em;
   color: var(--fg-1);
@@ -1025,6 +1028,9 @@ useHead({
 }
 
 .card-name {
+  display: flex;
+  align-items: center;
+  gap: 10px;
   font: 600 19px/1.1 var(--font-sans);
   letter-spacing: -0.02em;
   color: var(--fg-1);

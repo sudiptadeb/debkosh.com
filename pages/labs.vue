@@ -42,7 +42,8 @@
 
       <div v-for="tool in tools" :key="tool.name" class="table-row">
         <div class="cell-project">
-          <span class="dot" />
+          <ProjectIcon v-if="ICONS.includes(tool.name)" :name="tool.name" :size="20" />
+          <span v-else class="dot" />
           <a
             :href="tool.home || repoUrl(tool)"
             :target="tool.home?.startsWith('/') ? undefined : '_blank'"
@@ -81,6 +82,8 @@
 
 <script setup lang="ts">
 type Tool = { name: string; desc: string; stack: string; year: string; flagship?: boolean; home?: string }
+// Projects with an icon in public/brand/; the rest keep the status dot.
+const ICONS = ['memd', 'amarit', 'termulaa', 'etchosts', 'synckosh', 'keykosh', 'gulal', 'deskrig']
 const repoUrl = (t: Tool) => `https://github.com/debkosh/${t.name}`
 
 const tools: Tool[] = [
