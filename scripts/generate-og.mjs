@@ -153,13 +153,16 @@ function card({ kicker, title, date }) {
   };
 }
 
-async function render(node, fonts) {
+async function render(name, node, fonts) {
   const svg = await satori(node, { width: WIDTH, height: HEIGHT, fonts });
   const resvg = new Resvg(svg, {
     fitTo: { mode: 'width', value: WIDTH },
     background: BG,
   });
-  return resvg.render().asPng();
+  const png = resvg.render().asPng();
+  const out = path.join(OUT_DIR, `${name}.png`);
+  await writeFile(out, png);
+  console.log(`og: ${path.relative(ROOT, out)} (${(png.length / 1024).toFixed(1)} KB)`);
 }
 
 async function main() {
@@ -184,20 +187,20 @@ async function main() {
   for (const file of files) {
     const raw = await readFile(path.join(BLOG_DIR, file), 'utf8');
     const { data: fm } = matter(raw);
-    const png = await render(
+    const name = file.replace(/\.md$/, '');
+    await render(
+      name,
       card({
         kicker: kickerFor(fm),
-        title: fm.heading || fm.title || file.replace(/\.md$/, ''),
+        title: fm.heading || fm.title || name,
         date: formatDate(fm.date),
       }),
       fonts,
     );
-    const out = path.join(OUT_DIR, file.replace(/\.md$/, '.png'));
-    await writeFile(out, png);
-    console.log(`og: ${path.relative(ROOT, out)} (${(png.length / 1024).toFixed(1)} KB)`);
   }
 
-  const png = await render(
+  await render(
+    'default',
     card({
       kicker: 'DEBKOSH.COM',
       title: 'The part vendors leave out.',
@@ -205,9 +208,6 @@ async function main() {
     }),
     fonts,
   );
-  const out = path.join(OUT_DIR, 'default.png');
-  await writeFile(out, png);
-  console.log(`og: ${path.relative(ROOT, out)} (${(png.length / 1024).toFixed(1)} KB)`);
   console.log(`og: done — ${files.length} post card(s) + default.`);
 }
 
