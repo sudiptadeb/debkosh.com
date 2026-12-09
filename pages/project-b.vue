@@ -13,6 +13,7 @@
     <!-- HERO -->
     <section class="hero">
       <div class="inner">
+        <ProjectIcon name="project-b" :size="64" class="hero-icon" />
         <div class="eyebrow">
           <span class="dot" />
           An experiment · v0.2.83 · open source · development ongoing
@@ -398,6 +399,10 @@ useHead({
   box-shadow: 0 0 0 4px var(--accent-soft);
 }
 
+.hero-icon {
+  display: block;
+  margin-bottom: 20px;
+}
 .title {
   font: 600 clamp(34px, 5.6vw, 58px) / 1.04 var(--font-sans);
   letter-spacing: -0.035em;
