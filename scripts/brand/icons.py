@@ -14,8 +14,8 @@ def band_poly(cx,base,r,ya,yb,n=24):
 def icon(p,fg,sky,bg):
   sw=10
   if p=='project-b':  # leaf window: a stem, a sky top pane with two dots, and a leaf-shaped page below
-    return (f'<path d="M21 22Q21 19 24 19H35Q38 19 38 22V53H79Q82 53 82 56V63Q82 82 63 82H24Q21 82 21 79Z" fill="{fg}"/>'
-      f'<path d="M17 88Q28 52 56 51" fill="none" stroke="{bg}" stroke-width="4"/><path d="M38 47H44V55H38Z" fill="{bg}"/>'
+    return (f'<path d="M21 22Q21 19 24 19H35Q38 19 38 22V53Q29 58 24.5 76.5Q23.5 79 21 77Z" fill="{fg}"/>'
+      f'<path d="M27 82Q32 60 44 53H79Q82 53 82 56V63Q82 82 63 82Z" fill="{fg}"/>'
       f'<path d="M44 22Q44 19 47 19H57Q80 19 82 43Q82 48 78 48H44Z" fill="{sky}"/>'
       f'<circle cx="50" cy="27.5" r="2.2" fill="#FFFFFF"/><circle cx="50" cy="36.5" r="2.8" fill="#FFFFFF"/>')
   if p=='debkosh': return glyphicon('debkosh','deb',fg,sky)
