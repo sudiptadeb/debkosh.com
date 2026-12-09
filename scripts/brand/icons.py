@@ -18,6 +18,10 @@ def icon(p,fg,sky,bg):
       f'<path d="M27 82Q32 60 44 53H79Q82 53 82 56V63Q82 82 63 82Z" fill="{fg}"/>'
       f'<path d="M44 22Q44 19 47 19H57Q80 19 82 43Q82 48 78 48H44Z" fill="{sky}"/>'
       f'<circle cx="50" cy="27.5" r="2.2" fill="#FFFFFF"/><circle cx="50" cy="36.5" r="2.8" fill="#FFFFFF"/>')
+  if p=='dlauncher':  # home: a roof over a 2x2 grid of app tiles, the door tile in sky
+    def t(x,y,w,h,c): return f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="3" fill="{c}"/>'
+    return (f'<path d="M50 18L82 44H18Z" fill="{fg}" stroke="{fg}" stroke-width="4" stroke-linejoin="round"/>'
+      +t(27,51,20,12,fg)+t(53,51,20,12,fg)+t(27,67,20,13,fg)+t(53,67,20,13,sky))
   if p=='debkosh': return glyphicon('debkosh','deb',fg,sky)
   if p=='memd': return glyphicon('memd-m','m',fg,sky)
   if p=='amarit':

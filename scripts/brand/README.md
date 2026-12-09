@@ -16,6 +16,7 @@ an ink tile or ink on white; sky blue (#0EA5E9) marks the one living part of eac
 | gulal | a heap of colour as the top of the g | the g's bowl holds the heap |
 | etchosts | the slash and the file's lines | etc/hosts with a sky slash |
 | project-b | leaf window: a stem, a sky top pane with two dots, a leaf-shaped page | plain name |
+| dlauncher | home: a roof over a 2x2 grid of app tiles, the door tile in sky | plain name |
 
 ## Export
 
