@@ -83,7 +83,7 @@
 <script setup lang="ts">
 type Tool = { name: string; desc: string; stack: string; year: string; flagship?: boolean; home?: string }
 // Projects with an icon in public/brand/; the rest keep the status dot.
-const ICONS = ['memd', 'project-b', 'amarit', 'termulaa', 'etchosts', 'synckosh', 'keykosh', 'gulal', 'deskrig']
+const ICONS = ['memd', 'project-b', 'amarit', 'termulaa', 'etchosts', 'dlauncher', 'synckosh', 'keykosh', 'gulal', 'deskrig']
 const repoUrl = (t: Tool) => `https://github.com/debkosh/${t.name}`
 
 const tools: Tool[] = [
@@ -130,6 +130,13 @@ const tools: Tool[] = [
     name: 'etchosts',
     desc: 'An /etc/hosts file for Android without root: a local DNS-only VPN that answers your names on the phone and forwards the rest over DoH or UDP.',
     stack: 'Kotlin · VpnService · DoH',
+    year: '2026',
+  },
+  {
+    name: 'dlauncher',
+    home: 'https://github.com/debkosh/dlauncher/releases/latest',
+    desc: 'A fast, light Android home screen. Your most-used apps rank themselves, plus your own pages, widgets and live scene wallpapers. Plain Kotlin, no AndroidX; updates itself from GitHub.',
+    stack: 'Kotlin · Android',
     year: '2026',
   },
   {
