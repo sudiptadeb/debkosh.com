@@ -9,11 +9,17 @@ layered surfaces, single Sky accent, hairline borders). Static generation, no se
 
 | Route | What it is |
 |---|---|
-| `/` | The hub: hero + meta panel, Build (memd flagship, Project B feature card, linfer/linfer-bench, termulaa/amarit, synckosh/keykosh, keysat/etchosts, deskrig/sackup, more), Work (Ulaa + SASE stack), Write, About |
+| `/` | The hub: hero + meta panel, Build (memd flagship, Project B feature card, linfer/linfer-bench, termulaa/amarit, synckosh/keykosh, keysat/etchosts, gulal, deskrig/sackup, more), Work (Ulaa + SASE stack), Write, About |
 | `/blogs` | Blog index, year-grouped, driven by `content/blog/*.md` |
 | `/blogs/<slug>` | Article template: series eyebrow, short-version callout, prose, next-in-series card |
 | `/labs` | Project index, maintained tools only |
 | `/project-b` | Project B's own page: hero, architecture, gallery, features, honest status, install |
+| `/gulal` | gulal's own page: hero, how it decides, the playground, install |
+
+The playground on `/gulal` is not bundled. The page imports
+`public/gulal/playground.js` and `public/gulal/gulal.js` at runtime, and both
+are copies from the gulal repo: its `playground/playground.js`, and the `tsc`
+build of its `js/` package.
 
 Project cards and labs rows link the same way: the project name is the link, the
 whole card or row clicks through to it (a stretched `::after`), and the link
