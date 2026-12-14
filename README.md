@@ -75,9 +75,8 @@ connected to Cloudflare Workers Builds, so every push to `main` triggers a build
 (`npm ci && npm run generate`) and a deploy on Cloudflare's side. No GitHub
 secrets needed, and build output is not committed to git.
 
-Going live on the real domain is one step once you're ready:
-Cloudflare → Workers & Pages → debkosh-com → Settings → Domains & Routes →
-add `debkosh.com` (DNS is auto-configured since the domain is on Cloudflare).
+The Worker serves the site at `https://debkosh.com`. The domain is attached to
+it in Cloudflare: Workers & Pages → debkosh-com → Settings → Domains & Routes.
 
 ## Placeholders to replace
 
