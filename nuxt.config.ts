@@ -24,8 +24,9 @@ export default defineNuxtConfig({
   },
 
   content: {
-    // Inline `code` chips only; no fenced code blocks in these posts, so
-    // skip the syntax highlighter to keep the build lean.
+    // Inline `code` chips only; no fenced code blocks in these posts, so the
+    // syntax highlighter stays off, which is the module's default. The one
+    // setting here keeps article headings as plain text, not links to themselves.
     markdown: {
       anchorLinks: false,
     },
