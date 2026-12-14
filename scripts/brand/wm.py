@@ -7,7 +7,7 @@ from fontTools.pens.recordingPen import RecordingPen
 import os
 from fontTools.varLib.instancer import instantiateVariableFont
 F=instantiateVariableFont(TTFont(os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','..','public','fonts','space-grotesk-var.woff2')),{'wght':700}); GS=F.getGlyphSet(); CM=F.getBestCmap(); HM=F['hmtx']
-INK='#0F1419'; SKY='#0EA5E9'
+SKY='#0EA5E9'
 def gb(n):
   p=BoundsPen(GS); GS[n].draw(p); return p.bounds
 S=round(gb(CM[ord('l')])[2]-gb(CM[ord('l')])[0])
@@ -45,8 +45,6 @@ def build(proj,text,ink,sky):
   if proj=='etchosts' and 'c' in text and 'h' in text: gaps[text.index('h')]=S*2.6
   if proj=='synckosh' and 'o' in text: gaps[text.index('o')+1]=(gb(CM[ord('o')])[2]-gb(CM[ord('o')])[0])/2*1.3+30
   L,W=layout(text,gaps); ex=[]; bx=[]; XL=[]
-  by={l['ch']:l for l in L}; idx=lambda c,k=0:[l for l in L if l['ch']==c][k]
-  G=lambda l:l
   if proj=='memd':
     m=L[0]; d=L[-1]
     top=ASC+S*2.5
