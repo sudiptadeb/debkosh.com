@@ -153,7 +153,7 @@
 
         <!-- local AI stack -->
         <div class="cards-2">
-          <div class="card card-media">
+          <div class="card">
             <div class="card-img">
               <img
                 src="/images/linfer-doctor.webp"
@@ -182,7 +182,7 @@
             </div>
           </div>
 
-          <div class="card card-media">
+          <div class="card">
             <div class="card-img">
               <img
                 src="/images/linfer-bench-report.webp"
@@ -213,7 +213,7 @@
 
         <!-- terminal and ops -->
         <div class="cards-2">
-          <div class="card card-media">
+          <div class="card">
             <div class="card-img">
               <img
                 src="/images/termulaa-hero.webp"
@@ -243,7 +243,7 @@
             </div>
           </div>
 
-          <div class="card card-media">
+          <div class="card">
             <div class="card-img card-img-left">
               <img
                 src="/images/amarit-keep-alive.gif"
@@ -274,7 +274,7 @@
         <!-- synckosh, keykosh -->
         <div class="cards-2">
           <div class="card">
-            <div class="card-body card-body-flat">
+            <div class="card-body">
               <div class="card-head">
                 <h3 class="card-name"><ProjectIcon name="synckosh" /><a href="https://github.com/debkosh/synckosh" target="_blank" rel="noopener" class="card-link">synckosh</a></h3>
                 <span class="card-cat">Sync · Go library</span>
@@ -294,7 +294,7 @@
           </div>
 
           <div class="card">
-            <div class="card-body card-body-flat">
+            <div class="card-body">
               <div class="card-head">
                 <h3 class="card-name"><ProjectIcon name="keykosh" /><a href="https://github.com/debkosh/keykosh" target="_blank" rel="noopener" class="card-link">keykosh</a></h3>
                 <span class="card-cat">Secrets · CLI</span>
@@ -316,7 +316,7 @@
 
         <!-- keysat, etchosts -->
         <div class="cards-2">
-          <div class="card card-media">
+          <div class="card">
             <div class="card-img">
               <img
                 src="/images/keysat-overview.webp"
@@ -342,7 +342,7 @@
             </div>
           </div>
 
-          <div class="card card-media">
+          <div class="card">
             <div class="card-img">
               <img
                 src="/images/etchosts.webp"
@@ -372,7 +372,7 @@
         <!-- gulal -->
         <div class="cards-2">
           <div class="card">
-            <div class="card-body card-body-flat">
+            <div class="card-body">
               <div class="card-head">
                 <h3 class="card-name"><ProjectIcon name="gulal" /><NuxtLink to="/gulal" class="card-link">gulal</NuxtLink></h3>
                 <span class="card-cat">Colour · Go + TS library</span>
@@ -395,7 +395,7 @@
         <!-- deskrig, sackup -->
         <div class="cards-2">
           <div class="card">
-            <div class="card-body card-body-flat">
+            <div class="card-body">
               <div class="card-head">
                 <h3 class="card-name"><ProjectIcon name="deskrig" /><a href="https://github.com/debkosh/deskrig" target="_blank" rel="noopener" class="card-link">deskrig</a></h3>
                 <span class="card-cat">Testing · agents</span>
@@ -414,7 +414,7 @@
           </div>
 
           <div class="card">
-            <div class="card-body card-body-flat">
+            <div class="card-body">
               <div class="card-head">
                 <h3 class="card-name"><a href="https://github.com/debkosh/sackup" target="_blank" rel="noopener" class="card-link">sackup</a></h3>
                 <span class="card-cat">Android</span>
