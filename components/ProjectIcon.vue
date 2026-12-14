@@ -3,7 +3,7 @@
 </template>
 
 <script setup lang="ts">
-// A project's icon from public/brand/, exported by ~/PW_TOOLS/project-icons.
+// A project's icon from public/brand/, exported by scripts/brand.
 withDefaults(defineProps<{ name: string; size?: number }>(), { size: 22 })
 </script>
 

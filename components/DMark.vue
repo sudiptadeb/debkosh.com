@@ -10,7 +10,7 @@
 
 <script setup lang="ts">
 // The deb mark: "deb" under the kosh lid, the root of the project icon family.
-// Drawn from ~/PW_TOOLS/project-icons (Space Grotesk 700 outlines); the tile
+// Drawn from scripts/brand (Space Grotesk 700 outlines); the tile
 // follows --ink and the letters --bg, so it inverts with the theme.
 withDefaults(defineProps<{ size?: number }>(), { size: 24 })
 </script>
