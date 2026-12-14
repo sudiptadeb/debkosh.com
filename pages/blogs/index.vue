@@ -96,10 +96,6 @@ const groups = computed(() => {
   return [...byYear.entries()].map(([year, items]) => ({ year, posts: items }))
 })
 
-function postRoute(post: any) {
-  return `/blogs/${post._path.split('/').pop()}`
-}
-
 function shortDate(date: string) {
   return new Date(date).toLocaleDateString('en-US', {
     month: 'short',

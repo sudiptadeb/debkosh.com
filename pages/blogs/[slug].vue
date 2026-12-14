@@ -116,10 +116,6 @@ const eyebrow = computed(() => {
   return post.value?.tag || ''
 })
 
-function postRoute(doc: any) {
-  return `/blogs/${doc._path.split('/').pop()}`
-}
-
 function longDate(date: string) {
   return new Date(date).toLocaleDateString('en-US', {
     month: 'long',

@@ -1,6 +1,7 @@
 // RSS 2.0 feed for the blog, prerendered into the static output (see
 // nitro.prerender.routes in nuxt.config.ts). Dependency-free on purpose.
 import { serverQueryContent } from '#content/server'
+import { postRoute } from '~/utils/post-route'
 
 const SITE = 'https://debkosh.com'
 
@@ -25,8 +26,7 @@ export default defineEventHandler(async (event) => {
 
   const items = posts
     .map((post) => {
-      const slug = (post._path ?? '').split('/').filter(Boolean).pop() ?? ''
-      const link = `${SITE}/blogs/${slug}`
+      const link = `${SITE}${postRoute(post)}`
       const pubDate = toRfc822(post.date)
       return [
         '    <item>',
