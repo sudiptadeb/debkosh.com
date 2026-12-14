@@ -330,7 +330,6 @@ useSeoMeta({
     'An experiment in better browser architecture: a web-based shell anyone can customise, a small Go core, and Chromium\'s unpatched content layer. Mac and Android.',
   ogImage: 'https://debkosh.com/images/project-b.webp',
   ogUrl: 'https://debkosh.com/project-b',
-  twitterCard: 'summary_large_image',
 })
 
 useHead({
