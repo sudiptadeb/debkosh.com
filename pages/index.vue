@@ -369,7 +369,7 @@
           </div>
         </div>
 
-        <!-- gulal -->
+        <!-- gulal, naksha -->
         <div class="cards-2">
           <div class="card">
             <div class="card-body">
@@ -387,6 +387,26 @@
               <div class="card-links">
                 <NuxtLink to="/gulal" class="card-chip"><span class="card-chip-label">Site</span>debkosh.com/gulal <Icon name="arrow-right" :size="12" /></NuxtLink>
                 <a href="https://github.com/debkosh/gulal" target="_blank" rel="noopener" class="card-chip"><span class="card-chip-label">Repo</span>debkosh/gulal <Icon name="arrow-up-right" :size="12" /></a>
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-body">
+              <div class="card-head">
+                <h3 class="card-name"><ProjectIcon name="naksha" /><a href="https://naksha.debkosh.com" target="_blank" rel="noopener" class="card-link">naksha</a></h3>
+                <span class="card-cat">Web app</span>
+              </div>
+              <p class="card-tagline">A room planner that starts from a tape measure.</p>
+              <p class="card-desc">
+                Sketch a rough outline and type the measurements you have. The solver fills in the
+                rest and flags readings that don't add up, and clearance checks catch a fan, door or
+                fridge that won't fit. Works offline, and your homes stay on your device.
+              </p>
+              <div class="card-stack">TypeScript · Vue · three.js</div>
+              <div class="card-links">
+                <a href="https://naksha.debkosh.com" target="_blank" rel="noopener" class="card-chip"><span class="card-chip-label">Site</span>naksha.debkosh.com <Icon name="arrow-up-right" :size="12" /></a>
+                <a href="https://github.com/debkosh/naksha" target="_blank" rel="noopener" class="card-chip"><span class="card-chip-label">Repo</span>debkosh/naksha <Icon name="arrow-up-right" :size="12" /></a>
               </div>
             </div>
           </div>

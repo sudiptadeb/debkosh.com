@@ -83,7 +83,7 @@
 <script setup lang="ts">
 type Tool = { name: string; desc: string; stack: string; year: string; flagship?: boolean; home?: string }
 // Projects with an icon in public/brand/; the rest keep the status dot.
-const ICONS = ['memd', 'project-b', 'amarit', 'termulaa', 'etchosts', 'dlauncher', 'synckosh', 'keykosh', 'gulal', 'deskrig']
+const ICONS = ['memd', 'project-b', 'amarit', 'termulaa', 'etchosts', 'dlauncher', 'synckosh', 'keykosh', 'gulal', 'naksha', 'deskrig']
 const repoUrl = (t: Tool) => `https://github.com/debkosh/${t.name}`
 
 const tools: Tool[] = [
@@ -159,6 +159,13 @@ const tools: Tool[] = [
     year: '2026',
   },
   {
+    name: 'naksha',
+    home: 'https://naksha.debkosh.com',
+    desc: 'A room planner that starts from a tape measure: type the measurements you have, the solver fills in the rest and flags readings that don\'t add up. Plan and 3D views, clearance checks, offline.',
+    stack: 'TypeScript · Vue · three.js',
+    year: '2026',
+  },
+  {
     name: 'deskrig',
     desc: 'One testing interface for agents: window screenshots, real clicks, keys and trackpad scrolls, a frame stream and DMG installs, on this Mac or a clean macOS VM. Works without a display.',
     stack: 'Go · macOS · Tart',
@@ -181,7 +188,7 @@ const tools: Tool[] = [
 useSeoMeta({
   title: 'Lab',
   description:
-    'The maintained tools, indexed: memd, project-b, linfer, linfer-bench, amarit, termulaa, etchosts, dlauncher, synckosh, keykosh, gulal, deskrig, keysat, and sackup. Each entry is real, builds, and did the job it was made for.',
+    'The maintained tools, indexed: memd, project-b, linfer, linfer-bench, amarit, termulaa, etchosts, dlauncher, synckosh, keykosh, gulal, naksha, deskrig, keysat, and sackup. Each entry is real, builds, and did the job it was made for.',
   ogTitle: 'The lab · Sudipta Deb',
   ogDescription: 'The tools I keep running.',
   ogImage: 'https://debkosh.com/og/default.png',
