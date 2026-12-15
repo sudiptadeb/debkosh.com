@@ -11,7 +11,7 @@ tradeoffs really cost.
 - [Home](https://debkosh.com/)
 - [Blog](https://debkosh.com/blogs)
 - [Lab (projects)](https://debkosh.com/labs)
-- [Project B](https://debkosh.com/project-b): the browser experiment's own page (latest release v0.2.83, MIT licensed)
+- [Project B](https://debkosh.com/project-b): the browser experiment's own page (MIT licensed)
 - [RSS feed](https://debkosh.com/rss.xml)
 
 ## Projects
@@ -23,9 +23,9 @@ tradeoffs really cost.
   better browser architecture; a web-based shell anyone can customise, a
   small, safe Go core that owns every decision, and Chromium's unpatched
   content layer rendering pages behind one engine interface. Releases for
-  Apple silicon Macs and arm64 Android at
-  https://github.com/debkosh/project-b/releases/latest. Bookmark
-  folders shipped in v0.2.80; sync is planned, not shipped. Open source under
+  Apple silicon Macs, arm64 Android and, as a beta, arm64 Linux at
+  https://github.com/debkosh/project-b/releases/latest. Bookmarks,
+  history, passwords and passkeys sync end-to-end encrypted. Open source under
   the MIT licence. Development is ongoing.
 - [linfer](https://github.com/debkosh/linfer): the best local LLM
   inference setup for your machine; picks llama.cpp or MLX, installs it,

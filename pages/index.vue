@@ -111,7 +111,7 @@
         <!-- project-b -->
         <div class="flagship flagship-second">
           <div>
-            <div class="flagship-pill">Experiment · MIT · v0.2.83</div>
+            <div class="flagship-pill">Experiment · MIT</div>
             <h3 class="flagship-name"><ProjectIcon name="project-b" :size="30" /><NuxtLink to="/project-b" class="card-link">Project B</NuxtLink></h3>
             <p class="flagship-tagline">
               An experiment in better browser architecture. A browser you can DIY.
@@ -120,12 +120,12 @@
               The interface is a web-based shell anyone can customise or replace. Under it, a small,
               safe Go core owns every decision, and Chromium's content layer renders the pages,
               unpatched, behind one engine interface. Working today: per-site settings with an ad
-              blocker, userscripts, workspaces, bookmark folders, downloads and printing. Sync is
-              planned. One tree builds a Mac DMG and an Android APK, and installed copies update
-              themselves. Development is ongoing.
+              blocker, userscripts, workspaces, bookmark folders, passkeys and saved passwords,
+              and end-to-end encrypted sync. One tree builds for the Mac, Android and, as a beta, Linux, and installed copies
+              update themselves. Development is ongoing.
             </p>
             <div class="flagship-stack">
-              Web-based shell · Go core · C++ adapter · Chromium 155 content layer · macOS + Android
+              Web-based shell · Go core · C++ adapter · Chromium content layer · macOS + Android
             </div>
             <div class="flagship-links">
               <NuxtLink to="/project-b" class="flagship-btn">

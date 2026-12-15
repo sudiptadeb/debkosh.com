@@ -16,7 +16,7 @@
         <ProjectIcon name="project-b" :size="64" class="hero-icon" />
         <div class="eyebrow">
           <span class="dot" />
-          An experiment · v0.2.83 · open source · development ongoing
+          An experiment · open source · development ongoing
         </div>
         <h1 class="title">
           Project B: a browser you can <span class="accent">DIY</span>.
@@ -25,7 +25,7 @@
           An experiment in better browser architecture. The interface is a web-based shell anyone
           can customise or replace. Under it, a small, safe Go core makes every decision, and
           Chromium's content layer renders the pages, unpatched. It runs on Apple silicon Macs and
-          arm64 Android phones. Development is ongoing.
+          arm64 Android phones, and as a beta on arm64 Linux. Development is ongoing.
         </p>
         <div class="ctas">
           <a :href="RELEASES" target="_blank" rel="noopener" class="btn btn-primary">
@@ -209,15 +209,9 @@
         </div>
         <div>
           <ul class="notyet">
-            <li>Apple silicon Macs and arm64 Android only.</li>
-            <li>No saved passwords or form autofill of its own yet.</li>
+            <li>Apple silicon Macs, arm64 Android and arm64 Linux (a beta) only.</li>
             <li>No Safe Browsing warnings and no popup blocker yet.</li>
             <li>Chrome extensions are built in, but off behind a flag in Settings, Flags.</li>
-            <li>
-              Sync is planned, not shipped. It will use
-              <a href="https://github.com/debkosh/synckosh" target="_blank" rel="noopener">synckosh</a>,
-              an end-to-end encrypted sync library, which is public.
-            </li>
             <li>The Mac app isn't notarized, so macOS asks once before the first launch.</li>
             <li>
               It's open source under the
@@ -309,7 +303,11 @@ const features = [
   },
   {
     name: 'Bookmark folders',
-    desc: 'Sort bookmarks into folders, move them by drag, and search across every folder. New in 0.2.80.',
+    desc: 'Sort bookmarks into folders, move them by drag, and search across every folder.',
+  },
+  {
+    name: 'Sync you can keep private',
+    desc: 'Bookmarks, history, passwords and passkeys, encrypted before they leave your device, through a sync server you choose.',
   },
   {
     name: 'The everyday basics',
@@ -343,7 +341,6 @@ useHead({
         name: 'Project B',
         applicationCategory: 'BrowserApplication',
         operatingSystem: 'macOS, Android',
-        softwareVersion: '0.2.83',
         license: `${REPO}/blob/main/LICENSE`,
         codeRepository: REPO,
         url: 'https://debkosh.com/project-b',
