@@ -74,408 +74,64 @@
           ones.
         </p>
 
-        <!-- memd flagship -->
-        <div class="flagship">
-          <div>
-            <div class="flagship-pill">Flagship</div>
-            <h3 class="flagship-name"><ProjectIcon name="memd" :size="30" /><a href="https://memd.debkosh.com" target="_blank" rel="noopener" class="card-link">memd</a></h3>
-            <p class="flagship-tagline">Teach it once, every agent knows it.</p>
-            <p class="flagship-body">
-              The memory is a set of Markdown files the agent reads and maintains. You own them,
-              version them in Git, and carry them between tools. The server is only an adapter, the
-              files are the source of truth.
-            </p>
-            <div class="flagship-stack">
-              Markdown · Git · MCP adapter · Claude Code / Codex / Cursor / Gemini CLI
-            </div>
-            <div class="flagship-links">
-              <a href="https://github.com/debkosh/memd" target="_blank" rel="noopener" class="flagship-btn">
-                <span class="flagship-btn-label">Code</span>github.com/debkosh/memd
-                <Icon name="arrow-up-right" :size="13" stroke="var(--fg-3)" />
-              </a>
-              <a href="https://memd.debkosh.com" target="_blank" rel="noopener" class="flagship-btn">
-                <span class="flagship-btn-label">Docs</span>memd.debkosh.com
-                <Icon name="arrow-up-right" :size="13" stroke="var(--fg-3)" />
-              </a>
-            </div>
-          </div>
-          <a href="https://memd.debkosh.com" target="_blank" rel="noopener" class="flagship-media" aria-label="memd docs">
-            <img
-              src="/images/memd.webp"
-              alt="memd, an agent reading and maintaining its Markdown memory files"
-              loading="lazy"
-            />
+        <!-- the hosted apps -->
+        <div class="group-head">
+          <h3 class="group-title">Use them now</h3>
+          <span class="group-sub">One account opens all three.</span>
+          <a href="https://apps.debkosh.com" class="open-btn group-action">
+            Open apps <Icon name="arrow-right" :size="13" stroke="currentColor" />
           </a>
+        </div>
+        <div class="apps">
+          <div v-for="a in apps" :key="a.name" class="app">
+            <ProjectIcon :name="a.name" :size="40" />
+            <h4 class="app-name"><a :href="a.home" class="card-link">{{ a.name }}</a></h4>
+            <p class="app-line">{{ a.line }}</p>
+            <a :href="repo(a.name)" target="_blank" rel="noopener" class="code-link">GitHub</a>
+          </div>
         </div>
 
         <!-- project-b -->
-        <div class="flagship flagship-second">
+        <div class="feature">
           <div>
-            <div class="flagship-pill">Experiment · MIT</div>
-            <h3 class="flagship-name"><ProjectIcon name="project-b" :size="30" /><NuxtLink to="/project-b" class="card-link">Project B</NuxtLink></h3>
-            <p class="flagship-tagline">
-              An experiment in better browser architecture. A browser you can DIY.
+            <h3 class="feature-name"><ProjectIcon name="project-b" :size="30" /><a href="https://projectb.debkosh.com" class="card-link">Project B</a></h3>
+            <p class="feature-line">A browser you can make your own, for Mac, Android and Linux.</p>
+            <p class="feature-body">
+              The interface is a web page anyone can change or replace. A small Go core makes every
+              decision, and unpatched Chromium draws the pages.
             </p>
-            <p class="flagship-body">
-              The interface is a web-based shell anyone can customise or replace. Under it, a small,
-              safe Go core owns every decision, and Chromium's content layer renders the pages,
-              unpatched, behind one engine interface. Working today: per-site settings with an ad
-              blocker, userscripts, workspaces, bookmark folders, passkeys and saved passwords,
-              and end-to-end encrypted sync. One tree builds for the Mac, Android and, as a beta, Linux, and installed copies
-              update themselves. Development is ongoing.
-            </p>
-            <div class="flagship-stack">
-              Web-based shell · Go core · C++ adapter · Chromium content layer · macOS + Android
-            </div>
-            <div class="flagship-links">
-              <NuxtLink to="/project-b" class="flagship-btn">
-                <span class="flagship-btn-label">Tour</span>debkosh.com/project-b
-                <Icon name="arrow-right" :size="13" stroke="var(--fg-3)" />
-              </NuxtLink>
-              <a href="https://github.com/debkosh/project-b" target="_blank" rel="noopener" class="flagship-btn">
-                <span class="flagship-btn-label">Code</span>debkosh/project-b
-                <Icon name="arrow-up-right" :size="13" stroke="var(--fg-3)" />
-              </a>
-              <a href="https://github.com/debkosh/project-b/releases" target="_blank" rel="noopener" class="flagship-btn">
-                <span class="flagship-btn-label">Get it</span>Releases
-                <Icon name="arrow-up-right" :size="13" stroke="var(--fg-3)" />
-              </a>
+            <div class="feature-links">
+              <a href="https://projectb.debkosh.com" class="open-btn">Get Project B <Icon name="arrow-right" :size="13" stroke="currentColor" /></a>
+              <NuxtLink to="/project-b" class="code-link">How it's built</NuxtLink>
+              <a href="https://github.com/debkosh/project-b" target="_blank" rel="noopener" class="code-link">GitHub</a>
             </div>
           </div>
-          <NuxtLink to="/project-b" class="flagship-media" aria-label="Project B tour">
-            <img
-              src="/images/project-b.webp"
-              alt="Project B in the dark theme with a teal frame on a Mac, showing stripe.com, and the Mobile shell on an Android phone"
-              loading="lazy"
-            />
-          </NuxtLink>
+          <img
+            src="/images/project-b.webp"
+            alt="Project B in the dark theme with a teal frame on a Mac, showing stripe.com, and the Mobile shell on an Android phone"
+            loading="lazy"
+            class="feature-img"
+          />
         </div>
 
-        <!-- local AI stack -->
-        <div class="cards-2">
-          <div class="card">
-            <div class="card-img">
-              <img
-                src="/images/linfer-doctor.webp"
-                alt="linfer doctor on a 256 GB Apple Silicon machine, picking the backend and printing the URL and model id for the client"
-                loading="lazy"
-              />
-            </div>
-            <div class="card-body">
-              <div class="card-head">
-                <h3 class="card-name"><a href="https://github.com/debkosh/linfer" target="_blank" rel="noopener" class="card-link">linfer</a></h3>
-                <span class="card-cat">Local LLMs</span>
-              </div>
-              <p class="card-tagline">
-                The best local inference setup for your machine, without the hassle.
-              </p>
-              <p class="card-desc">
-                Picks llama.cpp or MLX for the hardware, installs it, fetches the model, sizes the
-                launch to the memory left after the weights, and hands your client one URL that never
-                changes. On one 256 GB Mac the right runtime made an agent call 2.6× faster than
-                Ollama.
-              </p>
-              <div class="card-stack">Go · llama.cpp · oMLX · OpenAI-compatible</div>
-              <div class="card-links">
-                <a href="https://github.com/debkosh/linfer" target="_blank" rel="noopener" class="card-chip"><span class="card-chip-label">Repo</span>debkosh/linfer <Icon name="arrow-up-right" :size="12" /></a>
-              </div>
-            </div>
-          </div>
-
-          <div class="card">
-            <div class="card-img">
-              <img
-                src="/images/linfer-bench-report.webp"
-                alt="a linfer-bench report comparing llama.cpp and MLX: verdict and throughput charts"
-                loading="lazy"
-              />
-            </div>
-            <div class="card-body">
-              <div class="card-head">
-                <h3 class="card-name"><a href="https://github.com/debkosh/linfer-bench" target="_blank" rel="noopener" class="card-link">linfer-bench</a></h3>
-                <span class="card-cat">Benchmark</span>
-              </div>
-              <p class="card-tagline">
-                Benchmark any OpenAI-compatible endpoint the way an agent uses it.
-              </p>
-              <p class="card-desc">
-                Decode and prefill speed cold and warm, tool-calling accuracy case by case, needle
-                retrieval. Tag runs and compare them, so a backend upgrade gets a before and after
-                instead of a feeling.
-              </p>
-              <div class="card-stack">Go · OpenAI-compatible · HTML report</div>
-              <div class="card-links">
-                <a href="https://github.com/debkosh/linfer-bench" target="_blank" rel="noopener" class="card-chip"><span class="card-chip-label">Repo</span>debkosh/linfer-bench <Icon name="arrow-up-right" :size="12" /></a>
-              </div>
-            </div>
+        <!-- everything else, one line each -->
+        <div v-for="g in groups" :key="g.title" class="group">
+          <h3 class="group-title">{{ g.title }}</h3>
+          <div class="tools">
+            <a v-for="t in g.tools" :key="t.name" :href="t.home || repo(t.name)" class="tool">
+              <ProjectIcon v-if="!t.plain" :name="t.name" :size="32" />
+              <span v-else class="tool-letter" aria-hidden="true">{{ t.name[0] }}</span>
+              <span>
+                <span class="tool-name">{{ t.name }}</span>
+                <span class="tool-line">{{ t.line }}</span>
+              </span>
+            </a>
           </div>
         </div>
 
-        <!-- terminal and ops -->
-        <div class="cards-2">
-          <div class="card">
-            <div class="card-img">
-              <img
-                src="/images/termulaa-hero.webp"
-                alt="termulaa, a coding agent and a streaming log in a single split terminal"
-                loading="lazy"
-              />
-            </div>
-            <div class="card-body">
-              <div class="card-head">
-                <h3 class="card-name"><ProjectIcon name="termulaa" /><a href="https://github.com/debkosh/termulaa" target="_blank" rel="noopener" class="card-link">termulaa</a></h3>
-                <span class="card-cat">Terminal</span>
-              </div>
-              <p class="card-tagline">
-                Your terminal and your coding agents in a browser tab, next to the app they're
-                building.
-              </p>
-              <p class="card-desc">
-                One small Go binary, loopback-only. Sessions survive the tab closing and come back
-                exactly as they were. Reach your machines from anywhere through an outbound tunnel,
-                from an Android app that pings you when an agent prints, or with
-                <code>termulaa exec laptop -- make test</code> from a script.
-              </p>
-              <div class="card-stack">Go · xterm.js · WebSocket · Android</div>
-              <div class="card-links">
-                <a href="https://github.com/debkosh/termulaa" target="_blank" rel="noopener" class="card-chip"><span class="card-chip-label">Repo</span>debkosh/termulaa <Icon name="arrow-up-right" :size="12" /></a>
-              </div>
-            </div>
-          </div>
-
-          <div class="card">
-            <div class="card-img card-img-left">
-              <img
-                src="/images/amarit-keep-alive.gif"
-                alt="amarit installing, running a web server, and bringing it back after a crash"
-                loading="lazy"
-              />
-            </div>
-            <div class="card-body">
-              <div class="card-head">
-                <h3 class="card-name"><ProjectIcon name="amarit" /><a href="https://github.com/debkosh/amarit" target="_blank" rel="noopener" class="card-link">amarit</a></h3>
-                <span class="card-cat">Ops · Go library</span>
-              </div>
-              <p class="card-tagline">Keep it alive. Keep it current.</p>
-              <p class="card-desc">
-                <code>amarit run</code> keeps any command running through crashes and reboots, with
-                its logs kept. Add one line to a Go program and every installed copy updates itself,
-                checksum-verified, rolling back if the new version doesn't come up. No config, no
-                root, no ports.
-              </p>
-              <div class="card-stack card-install">curl -fsSL https://raw.githubusercontent.com/debkosh/amarit/main/install.sh | sh</div>
-              <div class="card-links">
-                <a href="https://github.com/debkosh/amarit" target="_blank" rel="noopener" class="card-chip"><span class="card-chip-label">Repo</span>debkosh/amarit <Icon name="arrow-up-right" :size="12" /></a>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- synckosh, keykosh -->
-        <div class="cards-2">
-          <div class="card">
-            <div class="card-body">
-              <div class="card-head">
-                <h3 class="card-name"><ProjectIcon name="synckosh" /><a href="https://github.com/debkosh/synckosh" target="_blank" rel="noopener" class="card-link">synckosh</a></h3>
-                <span class="card-cat">Sync · Go library</span>
-              </div>
-              <p class="card-tagline">Sync for apps that keep the user's data on their devices.</p>
-              <p class="card-desc">
-                The server stores every item but can't read it: each one is sealed with a key only
-                the devices hold, and the server can't forge or alter one unnoticed. The newest edit
-                wins per item, devices work offline, and the server is an
-                <code>http.Handler</code> you mount behind your own sign-in.
-              </p>
-              <div class="card-stack">Go · bbolt · end-to-end encrypted</div>
-              <div class="card-links">
-                <a href="https://github.com/debkosh/synckosh" target="_blank" rel="noopener" class="card-chip"><span class="card-chip-label">Repo</span>debkosh/synckosh <Icon name="arrow-up-right" :size="12" /></a>
-              </div>
-            </div>
-          </div>
-
-          <div class="card">
-            <div class="card-body">
-              <div class="card-head">
-                <h3 class="card-name"><ProjectIcon name="keykosh" /><a href="https://github.com/debkosh/keykosh" target="_blank" rel="noopener" class="card-link">keykosh</a></h3>
-                <span class="card-cat">Secrets · CLI</span>
-              </div>
-              <p class="card-tagline">Your keys in one folder, sealed with one passphrase.</p>
-              <p class="card-desc">
-                Signing keys and secrets are sealed with age, so the folder can live in a private git
-                repo. On a new machine you clone it, type the passphrase, and every key is back where
-                it was. Sealing needs no passphrase, so scripts and agents can add keys they cannot
-                read.
-              </p>
-              <div class="card-stack">Go · age · git</div>
-              <div class="card-links">
-                <a href="https://github.com/debkosh/keykosh" target="_blank" rel="noopener" class="card-chip"><span class="card-chip-label">Repo</span>debkosh/keykosh <Icon name="arrow-up-right" :size="12" /></a>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- keysat, etchosts -->
-        <div class="cards-2">
-          <div class="card">
-            <div class="card-img">
-              <img
-                src="/images/keysat-overview.webp"
-                alt="keysat, the overview dashboard, built on the Deb Design System"
-                loading="lazy"
-              />
-            </div>
-            <div class="card-body">
-              <div class="card-head">
-                <h3 class="card-name"><a href="https://github.com/debkosh/keysat" target="_blank" rel="noopener" class="card-link">keysat</a></h3>
-                <span class="card-cat">macOS · same system</span>
-              </div>
-              <p class="card-tagline">A local-first keystroke and activity tracker for macOS.</p>
-              <p class="card-desc">
-                Everything you type, organized by app, domain, and directory, searchable and
-                charted, and it never leaves your machine. Password-like input is hashed, not
-                stored.
-              </p>
-              <div class="card-stack">Go · SQLite + FTS5 · Alpine.js</div>
-              <div class="card-links">
-                <a href="https://github.com/debkosh/keysat" target="_blank" rel="noopener" class="card-chip"><span class="card-chip-label">Repo</span>debkosh/keysat <Icon name="arrow-up-right" :size="12" /></a>
-              </div>
-            </div>
-          </div>
-
-          <div class="card">
-            <div class="card-img">
-              <img
-                src="/images/etchosts.webp"
-                alt="etc hosts on Android: the override on with three names, and recent lookups answered locally"
-                loading="lazy"
-              />
-            </div>
-            <div class="card-body">
-              <div class="card-head">
-                <h3 class="card-name"><ProjectIcon name="etchosts" /><a href="https://github.com/debkosh/etchosts" target="_blank" rel="noopener" class="card-link">etchosts</a></h3>
-                <span class="card-cat">Android</span>
-              </div>
-              <p class="card-tagline">An /etc/hosts file for your phone, without root.</p>
-              <p class="card-desc">
-                A local VPN that carries only DNS. Names in your list are answered on the phone,
-                everything else goes to the resolver you pick over DoH or UDP. Point a phone at a
-                staging box by name, per app if you like. Edits apply live.
-              </p>
-              <div class="card-stack">Kotlin · VpnService · DoH</div>
-              <div class="card-links">
-                <a href="https://github.com/debkosh/etchosts" target="_blank" rel="noopener" class="card-chip"><span class="card-chip-label">Repo</span>debkosh/etchosts <Icon name="arrow-up-right" :size="12" /></a>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- gulal, naksha -->
-        <div class="cards-2">
-          <div class="card">
-            <div class="card-body">
-              <div class="card-head">
-                <h3 class="card-name"><ProjectIcon name="gulal" /><NuxtLink to="/gulal" class="card-link">gulal</NuxtLink></h3>
-                <span class="card-cat">Colour · Go + TS library</span>
-              </div>
-              <p class="card-tagline">Colours made for where they sit.</p>
-              <p class="card-desc">
-                Random, seeded or from text, in palettes that sit well together, each fitted to the
-                scheme, background and accent it will sit with. For any background, the border and
-                inks that read on it. The same output in Go and TypeScript.
-              </p>
-              <div class="card-stack">Go · TypeScript · OKLCH · APCA</div>
-              <div class="card-links">
-                <NuxtLink to="/gulal" class="card-chip"><span class="card-chip-label">Site</span>debkosh.com/gulal <Icon name="arrow-right" :size="12" /></NuxtLink>
-                <a href="https://github.com/debkosh/gulal" target="_blank" rel="noopener" class="card-chip"><span class="card-chip-label">Repo</span>debkosh/gulal <Icon name="arrow-up-right" :size="12" /></a>
-              </div>
-            </div>
-          </div>
-
-          <div class="card">
-            <div class="card-body">
-              <div class="card-head">
-                <h3 class="card-name"><ProjectIcon name="naksha" /><a href="https://naksha.debkosh.com" target="_blank" rel="noopener" class="card-link">naksha</a></h3>
-                <span class="card-cat">Web app</span>
-              </div>
-              <p class="card-tagline">A room planner that starts from a tape measure.</p>
-              <p class="card-desc">
-                Sketch a rough outline and type the measurements you have. The solver fills in the
-                rest and flags readings that don't add up, and clearance checks catch a fan, door or
-                fridge that won't fit. Works offline, and your homes stay on your device.
-              </p>
-              <div class="card-stack">TypeScript · Vue · three.js</div>
-              <div class="card-links">
-                <a href="https://naksha.debkosh.com" target="_blank" rel="noopener" class="card-chip"><span class="card-chip-label">Site</span>naksha.debkosh.com <Icon name="arrow-up-right" :size="12" /></a>
-                <a href="https://github.com/debkosh/naksha" target="_blank" rel="noopener" class="card-chip"><span class="card-chip-label">Repo</span>debkosh/naksha <Icon name="arrow-up-right" :size="12" /></a>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- deskrig, sackup -->
-        <div class="cards-2">
-          <div class="card">
-            <div class="card-body">
-              <div class="card-head">
-                <h3 class="card-name"><ProjectIcon name="deskrig" /><a href="https://github.com/debkosh/deskrig" target="_blank" rel="noopener" class="card-link">deskrig</a></h3>
-                <span class="card-cat">Testing · agents</span>
-              </div>
-              <p class="card-tagline">Let an agent test an app the way a person would.</p>
-              <p class="card-desc">
-                Screenshots of one window, real clicks, keys and trackpad scrolls, a live frame
-                stream, and DMG installs, on this Mac's desktop or in a clean macOS VM with the same
-                commands. Works from agent shells, ssh and CI, which have no display.
-              </p>
-              <div class="card-stack">Go · macOS · Tart</div>
-              <div class="card-links">
-                <a href="https://github.com/debkosh/deskrig" target="_blank" rel="noopener" class="card-chip"><span class="card-chip-label">Repo</span>debkosh/deskrig <Icon name="arrow-up-right" :size="12" /></a>
-              </div>
-            </div>
-          </div>
-
-          <div class="card">
-            <div class="card-body">
-              <div class="card-head">
-                <h3 class="card-name"><a href="https://github.com/debkosh/sackup" target="_blank" rel="noopener" class="card-link">sackup</a></h3>
-                <span class="card-cat">Android</span>
-              </div>
-              <p class="card-tagline">
-                Back up your phone to a USB drive, simple enough for your parents. I built it for
-                exactly that.
-              </p>
-              <p class="card-desc">
-                Offline, no cloud, no accounts. Resumable, verified copies, plain language. Built
-                for people who find most apps overwhelming.
-              </p>
-              <div class="card-stack">Kotlin · Jetpack Compose · USB-OTG</div>
-              <div class="card-links">
-                <a href="https://github.com/debkosh/sackup" target="_blank" rel="noopener" class="card-chip"><span class="card-chip-label">Repo</span>debkosh/sackup <Icon name="arrow-up-right" :size="12" /></a>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- more -->
-        <div class="cards-2">
-          <div class="more-card more-wide">
-            <div class="more-head">
-              <span class="more-label">More</span>
-              <span class="more-sub">Smaller builds and experiments.</span>
-            </div>
-            <p class="more-body">
-              A Chrome sync analyzer, a Chrome Enterprise URL-pattern matcher, a child-learning
-              kiosk.
-            </p>
-            <div class="more-links">
-              <NuxtLink to="/labs" class="more-link">
-                Full index <Icon name="arrow-right" :size="13" />
-              </NuxtLink>
-              <a href="https://github.com/debkosh" target="_blank" rel="noopener" class="more-link">
-                All repos <Icon name="arrow-up-right" :size="13" />
-              </a>
-            </div>
-          </div>
-        </div>
+        <NuxtLink to="/labs" class="more-link build-more">
+          Everything, with details and code <Icon name="arrow-right" :size="13" />
+        </NuxtLink>
       </div>
     </section>
 
@@ -660,6 +316,41 @@
 </template>
 
 <script setup lang="ts">
+const repo = (name: string) => `https://github.com/debkosh/${name}`
+
+// The apps we host, also at apps.debkosh.com.
+const apps = [
+  { name: 'memd', home: 'https://memd.debkosh.com', line: 'One memory that all your AI agents share, kept as files you own.' },
+  { name: 'termulaa', home: 'https://termulaa.debkosh.com', line: 'Your terminals and coding agents, from any browser or your phone.' },
+  { name: 'synckosh', home: 'https://synckosh.debkosh.com', line: 'Private sync for apps on your devices. The server can\'t read it.' },
+]
+
+// The rest. `home` is where a tool can be used, if not its repo; `plain` ones have no icon.
+type Tool = { name: string; line: string; home?: string; plain?: boolean }
+const groups: { title: string; tools: Tool[] }[] = [
+  {
+    title: 'Apps',
+    tools: [
+      { name: 'naksha', home: 'https://naksha.debkosh.com', line: 'Plan a room from a tape measure' },
+      { name: 'dlauncher', home: 'https://github.com/debkosh/dlauncher/releases/latest', line: 'A fast, light Android home screen' },
+      { name: 'etchosts', line: 'A hosts file for Android, without root' },
+      { name: 'sackup', plain: true, line: 'Back up a phone to a USB drive' },
+      { name: 'keysat', plain: true, line: 'Private activity tracking for the Mac' },
+    ],
+  },
+  {
+    title: 'For developers',
+    tools: [
+      { name: 'amarit', line: 'Keeps programs running and up to date' },
+      { name: 'keykosh', line: 'Your keys in one folder, sealed' },
+      { name: 'deskrig', line: 'Lets agents test a real desktop app' },
+      { name: 'gulal', home: '/gulal', line: 'Colours made for where they sit' },
+      { name: 'linfer', plain: true, line: 'The right local AI setup for your machine' },
+      { name: 'linfer-bench', plain: true, line: 'Tests AI models the way agents use them' },
+    ],
+  },
+]
+
 const workChips = [
   'Secure web gateway',
   'ZTNA',
@@ -895,323 +586,228 @@ useHead({
   max-width: 620px;
 }
 
-/* ----- build: flagship ----- */
-.flagship {
-  border: 1px solid var(--border-strong);
-  border-radius: var(--radius-xl);
-  background: var(--surface-1);
-  padding: 28px;
-  display: grid;
-  grid-template-columns: 1fr 1.05fr;
-  gap: 32px;
-  align-items: center;
-}
-
-.flagship-pill {
+/* Where a project can be used comes first; its code is a quiet link beside it. */
+.open-btn {
   display: inline-flex;
   align-items: center;
   gap: 7px;
-  font: 500 9.5px/1 var(--font-mono);
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  color: var(--accent);
-  background: var(--accent-soft);
-  padding: 5px 9px;
-  border-radius: var(--radius-pill);
-  margin-bottom: 18px;
-}
-
-.flagship-name {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  font: 600 28px/1 var(--font-sans);
-  letter-spacing: -0.03em;
-  color: var(--fg-1);
-  margin: 0;
-}
-
-.flagship-tagline {
-  font: 500 15.5px/1.4 var(--font-sans);
-  color: var(--fg-1);
-  margin: 10px 0 0;
-}
-
-.flagship-body {
-  font: 400 13.5px/1.55 var(--font-sans);
-  color: var(--fg-2);
-  margin: 8px 0 0;
-  max-width: 520px;
-}
-
-.flagship-stack {
-  font: 400 11px/1.6 var(--font-mono);
-  color: var(--fg-3);
-  letter-spacing: 0.01em;
-  margin-top: 12px;
-}
-
-.flagship-links {
-  display: flex;
-  gap: 9px;
-  flex-wrap: wrap;
-  margin-top: 16px;
-}
-
-.flagship-btn {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  font: 500 11.5px/1 var(--font-mono);
-  color: var(--fg-1);
-  background: var(--bg);
-  border: 1px solid var(--border);
+  font: 600 12.5px/1 var(--font-sans);
+  color: var(--bg);
+  background: var(--fg-1);
   border-radius: var(--radius-md);
-  padding: 10px 13px;
+  padding: 10px 14px;
   text-decoration: none;
-  transition: border-color var(--dur-fast) var(--ease-out);
+  white-space: nowrap;
+  transition: background var(--dur-fast) var(--ease-out);
 }
 
-.flagship-btn:hover {
-  border-color: var(--accent);
+.open-btn:hover,
+.open-btn:focus-visible {
+  background: var(--accent);
+  color: var(--accent-fg);
 }
 
-.flagship-btn-label {
-  font: 500 9px/1 var(--font-mono);
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  color: var(--fg-3);
-}
-
-.flagship-media {
-  border: 1px solid var(--border);
-  border-radius: var(--radius-lg);
-  overflow: hidden;
-  background: var(--bg);
-}
-
-.flagship-media img {
-  width: 100%;
-  display: block;
-}
-
-/* ----- build: cards ----- */
-.cards-2 {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 12px;
-  margin-top: 12px;
-}
-
-.card {
-  border: 1px solid var(--border);
-  border-radius: var(--radius-lg);
-  background: var(--surface-1);
-  overflow: hidden;
-  display: flex;
-  flex-direction: column;
-  transition: border-color var(--dur-fast) var(--ease-out);
-}
-
-.card:hover {
-  border-color: var(--accent);
-}
-
-.card-img {
-  aspect-ratio: 16 / 10;
-  background: var(--surface-2);
-  border-bottom: 1px solid var(--border);
-  overflow: hidden;
-}
-
-.card-img img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: center top;
-  display: block;
-}
-
-.card-body {
-  padding: 18px;
-  display: flex;
-  flex-direction: column;
-  gap: 9px;
-  flex: 1;
-}
-
-.card-head {
-  display: flex;
-  align-items: baseline;
-  justify-content: space-between;
-  gap: 8px;
-}
-
-.card-name {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  font: 600 19px/1.1 var(--font-sans);
-  letter-spacing: -0.02em;
-  color: var(--fg-1);
-  margin: 0;
-}
-
-.card-cat {
-  font: 400 9.5px/1 var(--font-mono);
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  color: var(--fg-3);
-}
-
-.card-tagline {
-  font: 500 13.5px/1.45 var(--font-sans);
-  color: var(--fg-1);
-  margin: 0;
-}
-
-.card-desc {
-  font: 400 13px/1.55 var(--font-sans);
-  color: var(--fg-2);
-  margin: 0;
-}
-
-.card-stack {
-  font: 400 11px/1.6 var(--font-mono);
-  color: var(--fg-3);
-  margin-top: auto;
-  padding-top: 6px;
-}
-
-/* ----- card links: the name is the card's link; the whole card clicks through ----- */
-.card { position: relative; }
+/* The project name is the card's link; the whole card clicks through to it. */
 .card-link {
-  color: inherit;
+  color: var(--fg-1);
   text-decoration: none;
-  background-image: linear-gradient(var(--accent), var(--accent));
-  background-size: 0 1.5px;
-  background-position: 0 100%;
-  background-repeat: no-repeat;
-  transition: color var(--dur-fast) var(--ease-out), background-size var(--dur-fast) var(--ease-out);
 }
-.card .card-link::after {
+
+.card-link::after {
   content: '';
   position: absolute;
   inset: 0;
-  z-index: 0;
 }
-.card:hover .card-link,
-.card-link:hover,
-.card-link:focus-visible,
-.flagship-name .card-link:hover {
+
+.app:hover .card-link,
+.feature:hover .card-link,
+.card-link:focus-visible {
   color: var(--accent);
-  background-size: 100% 1.5px;
 }
-.card:has(.card-link) { cursor: pointer; }
-.card-links,
-.card-install {
-  position: relative;
-  z-index: 1;
-}
-.card-links {
+
+.group-head {
   display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  margin-top: 4px;
-}
-.card-chip {
-  display: inline-flex;
   align-items: center;
-  gap: 7px;
-  font: 500 11.5px/1 var(--font-mono);
-  color: var(--accent);
-  background: var(--bg);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-md);
-  padding: 8px 11px;
-  text-decoration: none;
-  transition: border-color var(--dur-fast) var(--ease-out), color var(--dur-fast) var(--ease-out);
+  gap: 4px 12px;
+  margin-bottom: 12px;
 }
-.card-chip:hover,
-.card-chip:focus-visible {
-  border-color: var(--accent);
-  color: var(--accent-hover);
+
+.group-title {
+  font: 600 15px/1.2 var(--font-sans);
+  letter-spacing: -0.01em;
+  color: var(--fg-1);
+  margin: 0;
 }
-.card-chip-label {
-  font: 500 9px/1 var(--font-mono);
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
+
+.group-sub {
+  font: 400 13px/1.3 var(--font-sans);
   color: var(--fg-3);
 }
-a.flagship-media {
-  display: block;
+
+.group-action {
+  margin-left: auto;
+}
+
+.apps {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+.app,
+.feature {
+  position: relative;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-xl);
+  background: var(--surface-1);
   transition: border-color var(--dur-fast) var(--ease-out);
 }
-a.flagship-media:hover { border-color: var(--accent); }
 
-.more-wide {
-  grid-column: 1 / -1;
+.app:hover,
+.feature:hover {
+  border-color: var(--accent);
 }
 
-.flagship-second {
-  margin-top: 12px;
-}
-
-.card-install {
-  overflow-wrap: anywhere;
-  user-select: all;
-}
-
-.card-img-left img {
-  object-position: left top;
-}
-
-.card-desc code {
-  font: 400 0.92em/1 var(--font-mono);
-  color: var(--fg-1);
-}
-
-.more-card {
-  border: 1px solid var(--border);
-  border-radius: var(--radius-lg);
-  background: transparent;
-  padding: 18px;
+.app {
   display: flex;
   flex-direction: column;
-  gap: 10px;
+  align-items: flex-start;
+  padding: 20px;
 }
 
-.more-head {
-  display: flex;
-  align-items: baseline;
-  gap: 12px;
-  flex-wrap: wrap;
+.app-name {
+  font: 600 18px/1.2 var(--font-sans);
+  letter-spacing: -0.02em;
+  margin: 14px 0 6px;
 }
 
-.more-label {
-  font: 500 10px/1 var(--font-mono);
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  color: var(--fg-3);
-}
-
-.more-sub {
-  font: 400 13px/1.5 var(--font-sans);
+.app-line {
+  font: 400 13.5px/1.5 var(--font-sans);
   color: var(--fg-2);
+  margin: 0 0 10px;
 }
 
-.more-body {
-  font: 400 13px/1.6 var(--font-sans);
+.app .code-link {
+  align-self: flex-start;
+  margin: auto 0 -10px -6px;
+}
+
+.feature {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 28px;
+  align-items: center;
+  margin-top: 12px;
+  padding: 24px;
+}
+
+.feature-name {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font: 600 24px/1.1 var(--font-sans);
+  letter-spacing: -0.03em;
+  color: var(--fg-1);
+  margin: 0 0 12px;
+}
+
+.feature-line {
+  font: 500 15px/1.45 var(--font-sans);
+  color: var(--fg-1);
+  margin: 0 0 8px;
+}
+
+.feature-body {
+  font: 400 13.5px/1.55 var(--font-sans);
   color: var(--fg-2);
   margin: 0;
 }
 
-.more-links {
+.feature-links {
+  position: relative;
+  z-index: 1;
   display: flex;
-  gap: 22px;
   flex-wrap: wrap;
-  margin-top: auto;
-  padding-top: 2px;
+  gap: 4px 10px;
+  margin-top: 18px;
+}
+
+.feature-img {
+  width: 100%;
+  border-radius: var(--radius-lg);
+  display: block;
+}
+
+.group {
+  margin-top: 36px;
+}
+
+.tools {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 4px 12px;
+  margin: 8px -10px 0;
+}
+
+.tool {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px;
+  border-radius: var(--radius-lg);
+  text-decoration: none;
+  transition: background var(--dur-fast) var(--ease-out);
+}
+
+.tool:hover,
+.tool:focus-visible {
+  background: var(--surface-2);
+}
+
+.tool-letter {
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 22%;
+  background: var(--surface-2);
+  color: var(--fg-2);
+  font: 600 15px/1 var(--font-sans);
+}
+
+.tool-name,
+.tool-line {
+  display: block;
+}
+
+.tool-name {
+  font: 600 14px/1.3 var(--font-sans);
+  color: var(--fg-1);
+}
+
+.tool-line {
+  font: 400 12.5px/1.4 var(--font-sans);
+  color: var(--fg-2);
+}
+
+.build-more {
+  margin-top: 24px;
+}
+
+.code-link {
+  position: relative;
+  z-index: 1;
+  align-self: center;
+  font: 500 12px/1 var(--font-sans);
+  color: var(--fg-3);
+  text-decoration: none;
+  padding: 10px 6px;
+}
+
+.code-link:hover,
+.code-link:focus-visible {
+  color: var(--accent);
 }
 
 .more-link {
@@ -1544,18 +1140,25 @@ a.flagship-media:hover { border-color: var(--accent); }
 }
 
 @media (max-width: 760px) {
-  .flagship {
+  .apps,
+  .feature {
     grid-template-columns: 1fr;
-    gap: 28px;
-    padding: 28px;
   }
 
-  .cards-2 {
-    grid-template-columns: 1fr;
+  .tools {
+    grid-template-columns: 1fr 1fr;
   }
 }
 
 @media (max-width: 640px) {
+  .tools {
+    grid-template-columns: 1fr;
+  }
+
+  .group-sub {
+    display: none;
+  }
+
   .nav-link {
     padding: 5px 6px;
     font-size: 12px;

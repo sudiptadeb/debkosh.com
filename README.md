@@ -21,14 +21,14 @@ The playground on `/gulal` is not bundled. The page imports
 are copies from the gulal repo: its `playground/playground.js`, and the `tsc`
 build of its `js/` package.
 
-Project cards and labs rows link the same way: the project name is the link, the
-whole card or row clicks through to it (a stretched `::after`), and the link
-chips sit above that layer. The target is the project's own page when it has
-one (memd docs, `/project-b`, `/gulal`, dlauncher's latest release), else its
-repo. A new project follows the same markup: `card-link` on the name and
-`card-chip`s for Site and Repo on the home page, and `home` in the `tools` list
-on `/labs`. Its icon is `public/brand/<name>.svg`, exported by `scripts/brand`
-(README there): `<ProjectIcon>` puts it beside the name on the home page, and
+Every page's header has an Apps button to apps.debkosh.com.
+
+The home page stays short: the hosted apps as three cards (`apps` in `pages/index.vue`),
+Project B with a picture, and one line for each other tool (`groups`). Details and
+stacks belong on `/labs`. Everywhere, a project links to the place it can be used
+(`home`: its own site, page or download), else to its repo, and the whole card or
+row is clickable. When there is a `home`, GitHub is a quiet link beside it. Its icon is `public/brand/<name>.svg`, exported by `scripts/brand`
+(README there): `<ProjectIcon>` puts it on the home page (`plain` there means no icon), and
 `/labs` shows it for the names listed in `ICONS`.
 
 ## Content
