@@ -321,7 +321,7 @@ const repo = (name: string) => `https://github.com/debkosh/${name}`
 // The apps we host, also at apps.debkosh.com.
 const apps = [
   { name: 'memd', home: 'https://memd.debkosh.com', line: 'One memory that all your AI agents share, kept as files you own.' },
-  { name: 'termulaa', home: 'https://termulaa.debkosh.com', line: 'Your terminals and coding agents, from any browser or your phone.' },
+  { name: 'termulaa', home: 'https://termulaa.debkosh.com', line: 'Your coding agents and terminals, from anywhere.' },
   { name: 'synckosh', home: 'https://synckosh.debkosh.com', line: 'Private sync for apps on your devices. The server can\'t read it.' },
 ]
 

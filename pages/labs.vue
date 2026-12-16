@@ -125,7 +125,7 @@ const tools: Tool[] = [
   {
     name: 'termulaa',
     home: 'https://termulaa.debkosh.com',
-    desc: 'Terminal and coding agents in a browser tab. Sessions survive the tab closing; reach your machines through an outbound tunnel, an Android app, or termulaa exec.',
+    desc: 'Your coding agents and terminals, from anywhere: a browser, the Android app or termulaa exec. Agents tell your phone when they need you and you answer from there. Terminals keep running when you close them.',
     stack: 'Go · xterm.js · WebSocket',
     year: '2025',
   },

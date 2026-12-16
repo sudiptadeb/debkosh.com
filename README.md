@@ -9,7 +9,7 @@ layered surfaces, single Sky accent, hairline borders). Static generation, no se
 
 | Route | What it is |
 |---|---|
-| `/` | The hub: hero + meta panel, Build (memd flagship, Project B feature card, linfer/linfer-bench, termulaa/amarit, synckosh/keykosh, keysat/etchosts, gulal/naksha, deskrig/sackup, more), Work (Ulaa + SASE stack), Write, About |
+| `/` | The hub: hero + meta panel, Build (the hosted apps, Project B, one line for each other tool), Work (Ulaa + SASE stack), Write, About |
 | `/blogs` | Blog index, year-grouped, driven by `content/blog/*.md` |
 | `/blogs/<slug>` | Article template: series eyebrow, short-version callout, prose, next-in-series card |
 | `/labs` | Project index, maintained tools only |
