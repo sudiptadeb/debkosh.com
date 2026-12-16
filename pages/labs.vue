@@ -57,11 +57,11 @@
         <div class="cell-mono">{{ tool.year }}</div>
         <div class="cell-link">
           <a v-if="tool.home" :href="tool.home" :target="tool.home.startsWith('/') ? undefined : '_blank'" rel="noopener">
-            {{ tool.home.startsWith('/') ? 'debkosh.com' + tool.home : tool.home.replace('https://', '') }}
+            {{ homeLabel(tool.home) }}
             <Icon :name="tool.home.startsWith('/') ? 'arrow-right' : 'arrow-up-right'" :size="12" />
           </a>
-          <a :href="repoUrl(tool)" target="_blank" rel="noopener">
-            debkosh/{{ tool.name }} <Icon name="arrow-up-right" :size="12" />
+          <a :href="repoUrl(tool)" target="_blank" rel="noopener" :class="{ 'code-link': tool.home }">
+            {{ tool.home ? 'GitHub' : 'debkosh/' + tool.name }} <Icon v-if="!tool.home" name="arrow-up-right" :size="12" />
           </a>
         </div>
       </div>
@@ -84,6 +84,8 @@
 type Tool = { name: string; desc: string; stack: string; year: string; flagship?: boolean; home?: string }
 // Projects with an icon in public/brand/; the rest keep the status dot.
 const ICONS = ['memd', 'project-b', 'amarit', 'termulaa', 'etchosts', 'dlauncher', 'synckosh', 'keykosh', 'gulal', 'naksha', 'deskrig']
+const homeLabel = (home: string) =>
+  home.startsWith('/') ? 'debkosh.com' + home : home.includes('/releases/') ? 'Download' : home.replace('https://', '')
 const repoUrl = (t: Tool) => `https://github.com/debkosh/${t.name}`
 
 const tools: Tool[] = [
@@ -97,7 +99,7 @@ const tools: Tool[] = [
   },
   {
     name: 'project-b',
-    home: '/project-b',
+    home: 'https://projectb.debkosh.com',
     desc: 'An experiment in better browser architecture: a web-based shell anyone can customise, a small, safe Go core that owns every decision, and Chromium\'s unpatched content layer rendering pages behind one engine interface. Releases for Apple silicon Macs and arm64 Android. Development is ongoing.',
     stack: 'Go · HTML/JS shell · Chromium · C++',
     year: '2026',
@@ -122,6 +124,7 @@ const tools: Tool[] = [
   },
   {
     name: 'termulaa',
+    home: 'https://termulaa.debkosh.com',
     desc: 'Terminal and coding agents in a browser tab. Sessions survive the tab closing; reach your machines through an outbound tunnel, an Android app, or termulaa exec.',
     stack: 'Go · xterm.js · WebSocket',
     year: '2025',
@@ -141,7 +144,8 @@ const tools: Tool[] = [
   },
   {
     name: 'synckosh',
-    desc: 'End-to-end encrypted sync for apps that keep the user\'s data on their devices. The server stores items but can\'t read them, the newest edit wins per item, and it mounts as a Go http.Handler behind your own sign-in.',
+    home: 'https://synckosh.debkosh.com',
+    desc: 'End-to-end encrypted sync for apps that keep the user\'s data on their devices. The server stores items but can\'t read them, the newest edit wins per item, and you can use ours, run your own, or build it into a Go app.',
     stack: 'Go · bbolt',
     year: '2026',
   },
@@ -416,6 +420,14 @@ useHead({
 
 .cell-link a:hover {
   color: var(--accent-hover);
+}
+
+.cell-link a.code-link {
+  color: var(--fg-3);
+}
+
+.cell-link a.code-link:hover {
+  color: var(--accent);
 }
 
 .ledger-note {
