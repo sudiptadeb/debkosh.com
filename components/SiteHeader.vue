@@ -5,6 +5,7 @@
       <nav class="hdr-nav" :style="{ gap: navGap }">
         <slot name="nav" />
       </nav>
+      <a href="https://apps.debkosh.com" class="hdr-apps">Apps</a>
       <div class="hdr-divider" />
       <ClientOnly>
         <ThemeToggle />
@@ -49,6 +50,22 @@ withDefaults(
   margin-left: auto;
   display: flex;
   align-items: center;
+}
+
+.hdr-apps {
+  font: 600 12.5px/1 var(--font-sans);
+  color: var(--bg);
+  background: var(--fg-1);
+  border-radius: var(--radius-md);
+  padding: 8px 12px;
+  text-decoration: none;
+  transition: background var(--dur-fast) var(--ease-out);
+}
+
+.hdr-apps:hover,
+.hdr-apps:focus-visible {
+  background: var(--accent);
+  color: var(--accent-fg);
 }
 
 .hdr-divider {

@@ -1,5 +1,5 @@
 <template>
-  <NuxtLink to="/" class="brand">
+  <NuxtLink to="/" class="brand" aria-label="Sudipta Deb, home">
     <DMark />
     <span class="brand-name">Sudipta Deb</span>
     <span v-if="domain" class="brand-domain">{{ domain }}</span>
@@ -42,6 +42,12 @@ withDefaults(
 
 @media (max-width: 640px) {
   .brand-domain {
+    display: none;
+  }
+}
+
+@media (max-width: 440px) {
+  .brand-name {
     display: none;
   }
 }
